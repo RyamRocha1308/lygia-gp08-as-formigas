@@ -121,7 +121,7 @@ $("#avatar").onclick = () => {
 let following = false;
 $("#followBtn").onclick = e => {
   following = !following;
-  e.target.textContent = following ? "Seguindo ✓" : "Seguir";
+  e.target.textContent = following ? "Seguindo" : "Seguir";
   e.target.classList.toggle("following", following);
   $("#nFollowers").textContent = following ? 843 : 842;
 };
