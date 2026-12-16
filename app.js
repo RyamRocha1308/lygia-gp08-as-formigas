@@ -125,7 +125,7 @@ $("#followBtn").onclick = e => {
   e.target.classList.toggle("following", following);
   $("#nFollowers").textContent = following ? 843 : 842;
 };
-$("#bell").onclick = e => { e.target.textContent = e.target.textContent === "🔔" ? "🔕" : "🔔"; };
+$("#bell").onclick = e => e.currentTarget.classList.toggle("on");
 $("#msgBtn").onclick = () => openModal(`<h3 class="m-title">Mensagem</h3><p class="m-caption">Lygia (perfil fictício) respondeu:<br><br><i>“Leia o conto até o fim e depois me conte o que viu no chão do quarto.”</i><br><br><small>Fala ficcional criada pelo GP 08.</small></p>`);
 
 /* ---------- CAPAS (arte em SVG; para usar foto, salve img/post-N.jpg) ---------- */
