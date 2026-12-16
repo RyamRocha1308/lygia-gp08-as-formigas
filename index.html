@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lygia Fagundes Telles | GP 08 — As Formigas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="ants" aria-hidden="true"></canvas>
+
+<div class="phone">
+  <header class="topbar">
+    <button class="icon-btn" aria-label="Voltar">‹</button>
+    <h1>lygia.fagundes.telles_gp08</h1>
+    <button class="icon-btn" id="bell" aria-label="Notificações">🔔</button>
+  </header>
+
+  <section class="profile">
+    <div class="avatar-ring"><div class="avatar" id="avatar"></div></div>
+    <div class="info">
+      <h2>Lygia Fagundes Telles | GP 08</h2>
+      <div class="stats">
+        <div><b id="nPosts">9</b><span>publicações</span></div>
+        <div><b id="nFollowers">842</b><span>seguidores</span></div>
+        <div><b>125</b><span>seguindo</span></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="bio">
+    Escritora brasileira (1918–2022).<br>
+    Contos e romances que exploram as relações humanas, a memória, o cotidiano e o fantástico.<br>
+    <em>Perfil literário fictício • GP 08 | Informática 3º ano</em> 📚<br>
+    <a class="bio-link" href="https://ryamrocha1308.github.io/lygia-gp08-as-formigas/quiz.html">🔗 quiz.asformigas.gp08 — teste sua leitura</a>
+  </p>
+  <div class="actions">
+    <button id="followBtn" class="btn primary">Seguir</button>
+    <button class="btn" id="msgBtn">Mensagem</button>
+  </div>
+
+  <div class="highlights" id="highlights"></div>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="grid" aria-label="Publicações">▦</button>
+    <button class="tab" data-tab="reels" aria-label="Reels">▶</button>
+    <button class="tab" data-tab="tagged" aria-label="Marcações">👤</button>
+  </nav>
+
+  <main>
+    <div class="grid" id="grid"></div>
+    <div class="grid hidden" id="reels"></div>
+    <div class="empty hidden" id="tagged">As formigas ainda não marcaram ninguém… 🐜</div>
+
+    <button class="quiz-banner" id="quizBanner">
+      <span class="qa">🐜</span>
+      <span><b>QUIZ INTERATIVO • Desvende o mistério</b><small>Stories: enquete + caixa de perguntas + leitura dramatizada</small></span>
+    </button>
+
+    <div class="comments" id="comments"></div>
+  </main>
+
+  <footer class="bottom">
+    <span>⌂</span><span>⌕</span><span>＋</span><span>▶</span><span class="mini"></span>
+  </footer>
+</div>
+
+<!-- Modal genérico -->
+<div class="overlay hidden" id="overlay">
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <button class="close" id="closeModal" aria-label="Fechar">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Visualizador de Stories -->
+<div class="overlay hidden" id="storyOverlay">
+  <div class="story" id="story">
+    <div class="bars" id="bars"></div>
+    <div class="story-head"><div class="mini"></div><span id="storyTitle"></span><button class="close" id="closeStory">✕</button></div>
+    <div class="story-body" id="storyBody"></div>
+    <div class="tap left" id="tapPrev"></div><div class="tap right" id="tapNext"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
