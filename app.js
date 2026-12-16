@@ -104,7 +104,8 @@ const COMMENTS = [
 (function avatar() {
   const a = $("#avatar"), img = new Image();
   img.src = "avatar.jpg"; img.alt = "Ilustração representando Lygia Fagundes Telles";
-  img.onload = () => { a.textContent = ""; a.appendChild(img); };
+  img.onload = () => { a.textContent = ""; a.appendChild(img); const n = img.cloneNode(); $("#navAvatar").textContent = ""; $("#navAvatar").appendChild(n); };
+  $("#navAvatar").textContent = "👩‍🦳";
   a.textContent = "👩‍🦳"; a.title = "Ilustração representando a autora (substitua por avatar.jpg)";
 })();
 
@@ -320,28 +321,5 @@ function renderComments() {
     c.appendChild(d);
   });
 }
-
-/* ---------- FORMIGAS NO FUNDO ---------- */
-(function ants() {
-  const cv = $("#ants"), ctx = cv.getContext("2d");
-  const fit = () => { cv.width = innerWidth; cv.height = innerHeight; };
-  addEventListener("resize", fit); fit();
-  const N = 14, A = Array.from({ length: N }, () => ({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, a: Math.random() * 6.28, s: .4 + Math.random() * .6 }));
-  let mx = -999, my = -999;
-  addEventListener("mousemove", e => { mx = e.clientX; my = e.clientY; });
-  (function loop(t) {
-    ctx.clearRect(0, 0, cv.width, cv.height);
-    ctx.font = "16px serif"; ctx.textAlign = "center";
-    A.forEach(a => {
-      const d = Math.hypot(a.x - mx, a.y - my);
-      if (d < 90) a.a = Math.atan2(a.y - my, a.x - mx); else a.a += (Math.random() - .5) * .15;
-      a.x += Math.cos(a.a) * a.s * (d < 90 ? 4 : 1); a.y += Math.sin(a.a) * a.s * (d < 90 ? 4 : 1);
-      if (a.x < -20) a.x = cv.width + 10; if (a.x > cv.width + 20) a.x = -10;
-      if (a.y < -20) a.y = cv.height + 10; if (a.y > cv.height + 20) a.y = -10;
-      ctx.save(); ctx.translate(a.x, a.y); ctx.rotate(a.a + Math.PI / 2); ctx.fillText("🐜", 0, 0); ctx.restore();
-    });
-    requestAnimationFrame(loop);
-  })();
-})();
 
 renderGrid(); renderHighlights(); renderComments();

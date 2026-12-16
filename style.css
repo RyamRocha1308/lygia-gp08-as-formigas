@@ -5,7 +5,6 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;color:var(--ink);font-family:var(--serif);min-height:100vh;display:flex;justify-content:center}
-#ants{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55}
 .hidden{display:none!important}
 button{font-family:inherit;color:inherit;cursor:pointer;background:none;border:0}
 
@@ -65,7 +64,7 @@ button{font-family:inherit;color:inherit;cursor:pointer;background:none;border:0
 .comment .heart.on{color:#e0394f}
 .comment small{color:var(--muted);display:block;font-size:.62rem}
 
-.bottom{position:fixed;bottom:0;width:100%;max-width:480px;background:var(--bg);border-top:1px solid #2a211c;display:flex;justify-content:space-around;align-items:center;padding:14px 0;font-size:1.5rem;z-index:5}
+.bottom{position:fixed;bottom:0;width:100%;max-width:480px;background:var(--bg);border-top:1px solid #262626;display:flex;justify-content:space-around;align-items:center;padding:10px 0 14px;z-index:5}
 .mini{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle,#e3c79c,#8a6640);border:2px solid var(--wine);display:inline-block}
 
 /* Modal */
@@ -130,3 +129,8 @@ mark{background:var(--wine);color:#fff;padding:0 3px;border-radius:3px}
 .bio-link:hover{text-decoration:underline}
 .code{background:#0b0908;border:1px solid #3a2c22;border-radius:10px;padding:12px;font:.78rem/1.5 Consolas,monospace;overflow:auto;color:#f1e4cf}
 .m-art small{font-size:.8rem;opacity:.8}
+
+.bottom button{width:44px;height:36px;display:grid;place-items:center;color:#fff}
+.bottom svg{width:26px;height:26px}
+.nav-avatar{width:26px;height:26px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle,#e3c79c,#8a6640);border:2px solid #fff;font-size:.95rem;line-height:1}
+.nav-avatar img{width:100%;height:100%;object-fit:cover}
