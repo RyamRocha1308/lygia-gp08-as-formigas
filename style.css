@@ -134,3 +134,61 @@ mark{background:var(--wine);color:#fff;padding:0 3px;border-radius:3px}
 .bottom svg{width:26px;height:26px}
 .nav-avatar{width:26px;height:26px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle,#e3c79c,#8a6640);border:2px solid #fff;font-size:.95rem;line-height:1}
 .nav-avatar img{width:100%;height:100%;object-fit:cover}
+
+/* ===== capas ===== */
+.cell{padding:0;display:block;background:#000}
+.cell .badge{top:8px;right:8px;width:20px;height:20px;filter:drop-shadow(0 0 3px #000)}
+.cell .badge svg{width:100%;height:100%}
+.cv{position:relative;aspect-ratio:1;overflow:hidden;container-type:inline-size;width:100%}
+.cv svg{position:absolute;inset:0;width:100%;height:100%}
+.cv-t{position:absolute;left:0;right:0;top:9%;padding:0 8%;text-align:center;font-size:8.6cqw;line-height:1.1;z-index:2;text-shadow:0 1px 8px #0008}
+.cv.left .cv-t{text-align:left;padding-right:45%;top:12%;font-size:10cqw}
+.cv-t em{display:block;color:var(--rose);font-size:1.15em}
+.cv-t small{display:block;font-size:.42em;margin-top:.6em;opacity:.9}
+.cv.t-paper .cv-t{text-shadow:none}
+.cv.t-paper .cv-t em{color:var(--wine)}
+.cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:4}
+.cv-count{position:absolute;top:10px;right:10px;background:#000a;color:#fff;font:600 .72rem system-ui,sans-serif;padding:4px 10px;border-radius:14px;z-index:5}
+.cv.slide-card{display:grid;place-items:center;padding:8%}
+.sc{font-size:5.2cqw;line-height:1.45;color:#3a1a14;text-align:center;max-width:92%}
+.sc b{font-size:1.4em;color:var(--wine)}
+.sc mark{background:var(--wine);color:#fff;padding:0 3px;border-radius:3px}
+.sc small{opacity:.75}
+.sc .source{font-size:.7em;color:#5a3a2a;margin-top:1em}
+
+/* ===== visor de post (Instagram) ===== */
+.modal.ig{padding:0;max-width:470px;background:#000;border:1px solid #262626;border-radius:12px;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.modal.ig .close{top:12px;right:14px;font-size:1.1rem;color:#fff;z-index:40;text-shadow:0 0 4px #000}
+.ig-head{display:flex;align-items:center;gap:10px;padding:10px 44px 10px 14px}
+.ig-head b{display:block;font-size:.88rem;font-weight:600;color:#fff}
+.ig-head small{font-size:.72rem;color:#a8a8a8}
+.ig-more{margin-left:auto;width:22px;color:#fff;display:none}
+.ig-av{width:34px;height:34px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle,#e3c79c,#8a6640);flex:none;font-size:1.1rem;box-shadow:0 0 0 2px #000,0 0 0 4px var(--wine)}
+.ig-av img{width:100%;height:100%;object-fit:cover}
+.ig-media{position:relative;background:#000}
+.heart-pop{position:absolute;inset:0;display:grid;place-items:center;font-size:6rem;color:#fff;pointer-events:none;animation:pop .8s;z-index:6;text-shadow:0 0 20px #0008}
+@keyframes pop{0%{transform:scale(.2);opacity:0}25%{transform:scale(1.15);opacity:1}100%{transform:scale(1);opacity:0}}
+.ig-bar{display:flex;gap:14px;padding:10px 14px 4px;color:#fff}
+.ig-bar button{width:26px;height:26px;color:#fff}
+.ig-bar svg{width:100%;height:100%}
+.ig-bar .sv{margin-left:auto}
+.ig-bar .like.on{color:#ff3040}.ig-bar .like.on svg{fill:#ff3040}
+.ig-bar .sv.on svg{fill:#fff}
+.ig-likes{padding:2px 14px;font-size:.88rem;color:#fff}
+.ig-cap{padding:4px 14px;font-size:.88rem;line-height:1.45;color:#f5f5f5;font-family:inherit}
+.ig-cap b{font-weight:600}
+.ig-vc{padding:2px 14px;font-size:.85rem;color:#a8a8a8;display:block}
+.ig-cm{padding:4px 14px;font-size:.85rem;line-height:1.4;color:#f5f5f5}
+.ig-cm p{margin:3px 0}
+.ig-when{padding:6px 14px 16px;font-size:.66rem;letter-spacing:.2px;color:#a8a8a8}
+.ig-link{display:block;margin:6px 14px;color:#7fb2ff;font-size:.88rem;text-decoration:none;font-weight:600}
+.modal.ig .dots{margin:8px 0 0}
+.modal.ig .dots i{width:6px;height:6px;background:#555}
+.modal.ig .dots i.on{background:#0095f6}
+.modal.ig .slides{border-radius:0}
+.modal.ig .carousel{position:relative}
+.modal.ig .car-nav{background:rgba(255,255,255,.85);color:#000;width:28px;height:28px;font-size:1.2rem;line-height:1}
+.modal.ig .reel{margin:0;border-radius:0;aspect-ratio:4/5;max-height:none}
+.reel .play{position:absolute;font-size:2.4rem;width:70px;height:70px;border-radius:50%;background:#0008;color:#fff}
+.code-card{display:grid;place-items:center;padding:6%}
+.code-card .code{font-size:3.3cqw;border:0;background:#0b0908;width:100%}
