@@ -106,8 +106,16 @@ const COMMENTS = [
   img.src = "avatar.jpg"; img.alt = "Ilustração representando Lygia Fagundes Telles";
   img.onload = () => { a.textContent = ""; a.appendChild(img); const n = img.cloneNode(); $("#navAvatar").textContent = ""; $("#navAvatar").appendChild(n); };
   $("#navAvatar").textContent = "👩‍🦳";
-  a.textContent = "👩‍🦳"; a.title = "Ilustração representando a autora (substitua por avatar.jpg)";
+  a.textContent = "👩‍🦳";
 })();
+
+/* ---------- FOTO DE PERFIL AMPLIADA ---------- */
+$("#avatar").onclick = () => {
+  openModal(`<div class="av-view"><div class="av-big">${$("#avatar").innerHTML}</div>
+    <div class="av-name"><b>lygia.fagundes.telles_gp08</b><small>Lygia Fagundes Telles | GP 08</small></div>
+    <div class="ig-bar av-bar"><button class="like" aria-label="Curtir">${IC.heart}</button><button aria-label="Enviar mensagem">${IC.comment}</button><button aria-label="Enviar">${IC.send}</button></div></div>`, "ig avatar-modal");
+  const l = $(".av-bar .like"); l.onclick = () => l.classList.toggle("on");
+};
 
 /* ---------- PERFIL ---------- */
 let following = false;
