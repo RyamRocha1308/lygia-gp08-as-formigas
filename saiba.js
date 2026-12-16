@@ -234,7 +234,7 @@
         <div class="rc-row static"><span class="rc-tx"><b>Grupo 8 (GP 08)</b><small>Informática · 3ª série</small></span></div>
         <div class="rc-row static"><span class="rc-tx"><b>#ModernismoDigital</b><small>Missão de Língua Portuguesa</small></span></div>
         <div class="rc-row static"><span class="rc-tx"><b>“As formigas”</b><small>Seminário dos Ratos, 1977</small></span></div>
-        <div class="rc-row static"><span class="rc-tx"><b>Edição consultada</b><small>[preencher: editora, ano]</small></span></div>
+        <div class="rc-row static"><span class="rc-tx"><b>Edição consultada</b><small>Trecho conferido em cópias online; confirmar no livro</small></span></div>
       </section>
       <p class="rc-foot">Conteúdo reunido da ABL e da Wikipédia, para o grupo conferir antes de apresentar. Perfil fictício • GP 08.</p>`;
 

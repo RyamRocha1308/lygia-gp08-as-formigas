@@ -12,51 +12,53 @@ const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls)
 
 /* ---------- DADOS ---------- */
 // TROQUE o trecho abaixo pelo trecho real do conto, com a edição e a página.
-const EDICAO = "TELLES, Lygia Fagundes. Seminário dos Ratos. [preencher: editora, ano, página]";
+const EDICAO = "TELLES, Lygia Fagundes. “As formigas”. In: Seminário dos Ratos, 1977. Trecho conferido em cópias online; confirmar na edição impressa.";
 
-// TROQUE pela fonte/crédito real das fotos da pasta imagens (autor, acervo ou site).
-const FOTOS_FONTE = "[preencher: fonte das fotos]";
+// Se o grupo descobrir o crédito real das fotos (autor, acervo ou site), troque o texto abaixo.
+const FOTOS_FONTE = "reunidas pelo GP 08 em pesquisa na internet; autoria não identificada.";
 
 const POSTS = [
   { id: 1, theme: "photo", photo: "imagens/2.jpg", title: "Quem foi <em>Lygia?</em>", icon: "✒️", type: "carousel",
-    slides: [{ img: "imagens/1.jpg" }, { img: "imagens/3.jpg" }, { img: "imagens/4.jpg" }],
-    caption: "Lygia Fagundes Telles nasceu em São Paulo e se tornou uma das maiores vozes da prosa brasileira. Seus contos e romances olham para a intimidade, a memória e as relações humanas — e, às vezes, deixam o fantástico entrar pela fresta. Pós-1945, mas com um projeto estético só dela. Arraste para ver as fotos. <small>Fotos: " + FOTOS_FONTE + "</small>",
+    slides: [{ img: "imagens/3.jpg" }, { img: "imagens/1.jpg" }, { img: "imagens/5.jpg" }, { img: "imagens/4.jpg" }, { img: "imagens/6.jpg" }],
+    caption: "Lygia Fagundes Telles nasceu em São Paulo e se tornou uma das maiores vozes da prosa brasileira. Seus contos e romances olham para a intimidade, a memória e as relações humanas — e, às vezes, deixam o fantástico entrar pela fresta. Pós-1945, mas com um projeto estético só dela. Arraste para ver as fotos. <small>Fotos " + FOTOS_FONTE + "</small>",
     art: "Quem foi Lygia?", emoji: "👩‍🦳" },
   { id: 2, theme: "green", title: "As <em>Formigas</em>", sub: "Conto publicado em Seminário dos Ratos, 1977", icon: "🐜", type: "single",
     caption: "“As formigas” faz parte de Seminário dos Ratos (1977), livro em que o cotidiano é rachado por situações estranhas. Aqui, o estranho chega devagar, pelo chão do quarto.",
     art: "As Formigas", emoji: "🐜" },
   { id: 3, theme: "dark", title: "Duas estudantes, <em>um mistério</em>", icon: "🏚️", type: "single",
-    caption: "Duas jovens estudantes alugam um quarto num velho sobrado. O espaço — apertado, antigo, cheio de silêncios — já diz muito: a casa é uma personagem. Repare como o ambiente prepara o medo antes de qualquer coisa acontecer.",
+    caption: "Ao anoitecer, duas estudantes sem muito dinheiro chegam a uma pensão num velho sobrado de janelas ovaladas, “iguais a dois olhos tristes”. O quarto fica no sótão, com o teto tão baixo que parte dele só se alcança de gatinhas. O espaço já diz muito: a casa é quase uma personagem, e o ambiente prepara o medo antes de qualquer fato estranho.",
     art: "O quarto no sobrado", emoji: "🏚️" },
   { id: 4, theme: "paper", title: "O olhar da <em>narradora</em>", icon: "🖋️", type: "single",
-    caption: "A história é contada em primeira pessoa. Ela narra o que viu e sentiu — e é por esse filtro que o leitor decide se acredita ou não. Narradora que sabe tanto quanto a gente: é isso que aumenta o suspense.",
+    caption: "A história é contada em primeira pessoa por uma das estudantes, que cursa Direito. Ela tem medo: abraça o ursinho de pelúcia, diz ter nojo de osso e sonha com o anão. A prima, que estuda Medicina, é a curiosa e racional. Só sabemos o que a narradora vê e sente, e é por esse filtro que o leitor decide se acredita ou não.",
     art: "Narração em 1ª pessoa", emoji: "🖋️" },
   { id: 5, theme: "dark", title: "Quando o fantástico <em>invade o real</em>", icon: "🎬", type: "reel",
-    caption: "Reel: encenação com falas FICCIONAIS inspiradas no clima do conto. Trechos reais devem ser citados do livro, com a edição." },
+    caption: "Reel: encenação com falas inventadas pelo GP 08, inspiradas no clima do conto. Não são trechos do livro." },
   { id: 6, theme: "paper", title: "O que as formigas <em>simbolizam?</em>", icon: "🎠", type: "carousel",
     caption: "Carrossel: arraste e veja como detalhes pequenos viram sentido. (Interpretações — não verdades únicas.)",
     slides: [
       { h: "Pequenas, mas muitas", t: "As formigas agem em grupo e em silêncio. O medo no conto não vem de um grande susto, e sim do acúmulo de pequenos sinais." },
-      { h: "O trecho", t: "Cole aqui um <mark>trecho curto e fiel</mark> do conto.", src: EDICAO },
-      { h: "Linguagem", t: "Frases simples, descrições do cotidiano e um clima que vai ficando tenso: o estranho nasce do concreto." },
-      { h: "Leitura possível", t: "As formigas podem sugerir o que persiste e trabalha sob a superfície: a morte, a memória, o que não se resolve. E você, o que vê?" }
+      { h: "Só de ida", t: "Elas entram em trilha por baixo da porta e vão direto ao caixotinho de ossos, sem trilha de volta. De dia somem; à noite, voltam. O que elas fazem ali é o que ninguém consegue explicar." },
+      { h: "O trecho", t: "A dona da pensão avisa, logo na chegada: <mark>“O inquilino antes de vocês também estudava medicina, tinha um caixotinho de ossos que esqueceu aqui, estava sempre mexendo neles.”</mark>", src: EDICAO },
+      { h: "Leitura possível", t: "As formigas montam um esqueleto, como um filme de morte passado ao contrário. Podem sugerir o que persiste e trabalha sob a superfície: a morte, a memória, o que não se resolve. E você, o que vê?" }
     ] },
   { id: 7, theme: "paper", title: "Uma vida em <em>capítulos</em>", icon: "⏳", type: "carousel",
-    caption: "Linha do tempo: de São Paulo ao século XXI. Lygia viveu 103 anos e atravessou quase todo o século XX escrevendo. Passe os slides e veja onde “As formigas” entra nessa história.",
+    caption: "Linha do tempo: de São Paulo ao século XXI. Lygia viveu 103 anos e escreveu por mais de seis décadas. Passe os slides e veja onde “As formigas” entra nessa história. <small>Fontes: ABL e Wikipédia.</small>",
     slides: [
-      { h: "1918", t: "Lygia Fagundes Telles nasce em São Paulo, em 19 de abril." },
-      { h: "Formação", t: "Estuda Direito, mas é a literatura que vira o centro da sua vida. Estreia cedo, ainda jovem, com livros de contos." },
+      { h: "1918", t: "Lygia Fagundes Telles nasce em São Paulo, em 19 de abril. Cresce em cidades do interior paulista, onde o pai trabalhava como promotor." },
+      { h: "Formação", t: "Estuda Direito no Largo de São Francisco, em São Paulo. A literatura vira o centro da vida: estreia aos 20 anos, com o livro de contos <mark>Porão e Sobrado</mark> (1938)." },
+      { h: "1954", t: "Publica <mark>Ciranda de Pedra</mark>, seu primeiro romance, que a torna conhecida em todo o país." },
+      { h: "1973", t: "Publica o romance <mark>As Meninas</mark>, premiado com o Jabuti, o Coelho Neto (ABL) e o prêmio da APCA." },
       { h: "1977", t: "Publica <mark>Seminário dos Ratos</mark>, livro de contos que inclui “As formigas”: o fantástico rachando o cotidiano." },
-      { h: "Reconhecimento", t: "Ocupa uma cadeira na Academia Brasileira de Letras e recebe o Prêmio Camões (2005). <small>(Grupo: conferir datas e prêmios na pesquisa.)</small>" },
+      { h: "Reconhecimento", t: "Ocupa a Cadeira 16 da Academia Brasileira de Letras (posse em 1987) e recebe o Prêmio Camões, o maior da língua portuguesa, em 2005." },
       { h: "2022", t: "Morre em São Paulo, em 3 de abril, aos 103 anos — deixando uma obra que continua sendo lida e relida." }
     ] },
   { id: 8, theme: "green", title: "Quem habita o <em>sobrado?</em>", icon: "🕯️", type: "carousel",
-    caption: "Personagens, espaço, conflito e linguagem em 4 slides. O conto é pequeno, mas cada elemento carrega peso. Releia com esse olhar.",
+    caption: "Personagens, espaço, conflito e linguagem em 4 slides. O conto é pequeno, mas cada elemento carrega peso. Releia com esse olhar. (Contém spoilers.)",
     slides: [
-      { h: "A narradora", t: "Jovem estudante que conta tudo em 1ª pessoa. Ela é nossa única janela para o quarto — e isso limita (e aguça) o que sabemos." },
-      { h: "A prima e a dona da casa", t: "A companhia da outra jovem divide o medo; a dona do sobrado aparece como figura de autoridade e mistério. <small>(Confirmar detalhes e nomes no texto.)</small>" },
-      { h: "Espaço e conflito", t: "Um quarto barato num sobrado velho: o espaço apertado prepara o medo. O conflito é entre a razão das estudantes e aquilo que o quarto parece esconder." },
-      { h: "Linguagem", t: "Frases curtas, detalhes do cotidiano, sugestão em vez de explicação. Exemplo: <mark>cole um trecho fiel</mark>", src: EDICAO }
+      { h: "A narradora", t: "Estuda Direito e conta tudo em 1ª pessoa. Tem medo: abraça o ursinho de pelúcia, tem nojo de osso e sonha com o anão. Ela é nossa única janela para o quarto, e isso limita (e aguça) o que sabemos." },
+      { h: "A prima e a dona da pensão", t: "A prima estuda Medicina e é racional e curiosa: fascinada pelo esqueleto de anão, decide montá-lo. A dona é uma velha de peruca preta e charutinho, que fala pouco e só se preocupa com o gato." },
+      { h: "Espaço e conflito", t: "Um quarto no sótão, de teto em declive, num sobrado velho que cheira a bolor. O conflito é entre a razão da prima e formigas que parecem montar sozinhas o esqueleto. <small>(Spoiler: as duas fogem de madrugada.)</small>" },
+      { h: "Linguagem", t: "Comparações do cotidiano que dão vida à casa: <mark>“…velho sobrado de janelas ovaladas, iguais a dois olhos tristes, um deles vazado por uma pedrada.”</mark> A casa ganha olhos e já nos olha de volta.", src: EDICAO }
     ] },
   { id: 9, theme: "dark", title: "Código do <em>mistério</em>", icon: "💻", type: "digital",
     caption: "Missão #ModernismoDigital (Informática): este perfil inteiro foi programado pelo GP 08 com HTML, CSS e JavaScript. O quiz do link na bio testa sua leitura de “As formigas” e de Lygia." }
@@ -86,10 +88,10 @@ const HIGHLIGHTS = [
     { k: "PÓS-1945", h: "Um projeto só dela", t: "A obra dialoga com a literatura brasileira pós-1945, mas segue um caminho próprio: Lygia não escreve como Clarice, nem como Guimarães Rosa, nem como João Cabral.", art: "paths" }
   ] },
   { name: "O conto", stories: [
-    { k: "AS FORMIGAS", h: "Duas estudantes, um quarto", t: "Duas jovens estudantes alugam um quarto num velho sobrado. A situação parece simples e comum, e é daí que o mistério começa.", art: "girlshouse" },
+    { k: "AS FORMIGAS", h: "Duas estudantes, um quarto", t: "A narradora (Direito) e a prima (Medicina) chegam a uma pensão num velho sobrado. O quarto, no sótão, guarda um caixotinho com ossos de anão, esquecido pelo inquilino anterior.", art: "girlshouse" },
     { k: "NARRAÇÃO", h: "Quem conta a história?", t: "Uma das jovens narra em <b>1ª pessoa</b>. Só sabemos o que ela vê e sente, e é por isso que o leitor sente o medo junto com ela.", art: "eye" },
-    { k: "ESPAÇO", h: "O sobrado fala", t: "Um prédio velho e um quarto apertado criam o clima de tensão antes mesmo de algo acontecer. O ambiente é parte da história.", art: "house" },
-    { k: "AS FORMIGAS", h: "Pequenas, muitas, silenciosas", t: "Elas não gritam, não atacam, só aparecem. O medo vem do acúmulo de pequenos sinais, e não de um grande susto.", art: "trail" },
+    { k: "ESPAÇO", h: "O sobrado fala", t: "Um sobrado velho, com janelas que lembram dois olhos tristes, e um quarto de sótão com teto baixo criam a tensão antes mesmo de algo acontecer.", art: "house" },
+    { k: "AS FORMIGAS", h: "Pequenas, muitas, silenciosas", t: "Entram em trilha por baixo da porta e vão direto aos ossos, sem trilha de volta. O medo vem do acúmulo de pequenos sinais, e não de um grande susto.", art: "trail" },
     { k: "GÊNERO", h: "Quando o fantástico invade o real", t: "Nada é explicado com todas as letras. O estranho entra no cotidiano e fica, e esse é o jeito de Lygia contar.", art: "door" },
     { k: "LEITURA POSSÍVEL", h: "O que elas simbolizam?", t: "Uma interpretação: o que persiste debaixo da superfície, como a memória, a morte e o que não se resolve. É uma leitura, e a sua pode ser outra.", art: "question" }
   ] },
@@ -99,8 +101,8 @@ const HIGHLIGHTS = [
 const STORIES_QUIZ = [
   { type: "poll", k: "ENQUETE", h: "Você dormiria nesse quarto?", art: "house", opts: ["Sim, sem medo 😎", "Só de luz acesa 💡", "Nem pensar 🏃"], fake: [18, 41, 41] },
   { type: "ask", k: "CAIXA DE PERGUNTAS", h: "O que as formigas representam para você?", art: "question" },
-  { type: "read", k: "LEITURA DRAMATIZADA", h: "Ouça o clima do conto", art: "trail", lines: ["Era um quarto simples, num sobrado antigo…", "As duas estudantes não sabiam ainda…", "…o que se movia, bem baixinho, pelo chão."], note: "Texto FICCIONAL do grupo, só para criar o clima. Para citar o livro, use um trecho fiel com a edição." },
-  { type: "cta", k: "DESAFIO", h: "Pronto para decifrar o mistério?", t: "São 18 perguntas sobre o conto e sobre a autora. Quanto você acerta?", art: "bookant", link: "quiz.html", label: "Fazer o quiz agora ›" }
+  { type: "read", k: "LEITURA DRAMATIZADA", h: "Ouça o clima do conto", art: "trail", lines: ["Era um quarto simples, num sobrado antigo…", "As duas estudantes não sabiam ainda…", "…o que se movia, bem baixinho, pelo chão."], note: "Texto FICCIONAL do grupo, só para criar o clima. Não é trecho do livro." },
+  { type: "cta", k: "DESAFIO", h: "Pronto para decifrar o mistério?", t: "São 26 perguntas sobre o conto e sobre a autora. Quanto você acerta?", art: "bookant", link: "quiz.html", label: "Fazer o quiz agora ›" }
 ];
 
 const QUIZ = [
@@ -112,11 +114,11 @@ const QUIZ = [
 ];
 
 const REEL = [
-  "🎬 Cena 1 — noite. Duas estudantes entram no quarto.",
-  "“Esse quarto é barato… e a casa é velha.”",
-  "“Você ouviu isso?”",
-  "🐜 … passinhos, bem baixinhos, no chão.",
-  "O que parecia comum já não é.",
+  "🎬 Cena 1 — anoitecer. Duas estudantes diante de um velho sobrado.",
+  "“A casa parece estar nos olhando.”",
+  "“Quem deixou esse caixote de ossos aqui?”",
+  "🐜 … uma trilha fina cruza o chão. Só de ida.",
+  "“Os ossos mudaram de lugar.”",
   "#AsFormigas • Lygia Fagundes Telles"
 ];
 

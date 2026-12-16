@@ -15,6 +15,11 @@ const BANK = [
   { c: "book", q: "De onde vem o medo no conto?", o: ["Do acúmulo de pequenos sinais", "De uma grande batalha", "De um monstro gigante", "De uma catástrofe natural"], e: "As formigas agem em grupo e em silêncio: o medo vem do detalhe repetido." },
   { c: "book", q: "Segundo a leitura proposta pelo grupo, o que as formigas podem simbolizar? (interpretação)", o: ["O que persiste sob a superfície: memória, morte, o não resolvido", "A riqueza e o progresso", "A alegria da juventude", "A vida no campo"], e: "É uma leitura possível, não a única. O conto deixa espaço para o leitor interpretar." },
   { c: "book", q: "Qual traço de linguagem marca o conto?", o: ["Sugestão em vez de explicação, com detalhes do cotidiano", "Versos rimados e métrica fixa", "Linguagem regional do sertão", "Excesso de diálogos humorísticos"], e: "Lygia sugere mais do que diz, e é isso que mantém a tensão." },
+  { c: "book", q: "O que a prima da narradora estuda?", o: ["Medicina", "Direito", "Letras", "Arquitetura"], e: "A prima estuda Medicina. A narradora estuda Direito, e é por isso que a dona da pensão confunde as duas." },
+  { c: "book", q: "O que as estudantes encontram no quarto, dentro de um caixotinho?", o: ["Ossos de um anão", "Cartas antigas", "Joias esquecidas", "Livros de anatomia"], e: "O caixotinho foi esquecido pelo inquilino anterior, que também estudava Medicina." },
+  { c: "book", q: "Como se movem as formigas no conto?", o: ["Em trilha, sempre de ida e sem volta", "Soltas, espalhadas pelo quarto", "Só de dia, perto da janela", "Saindo do caixote em direção à porta"], e: "A narradora estranha que não há trilha de volta, só de ida." },
+  { c: "book", q: "O que as formigas parecem fazer com os ossos?", o: ["Montar o esqueleto, ossinho por ossinho", "Levá-los embora, um a um", "Destruí-los", "Escondê-los debaixo do assoalho"], e: "Os ossos vão mudando de posição até o esqueleto quase inteiro, num processo inverso ao de uma decomposição." },
+  { c: "book", q: "Como as estudantes reagem no final?", o: ["Arrumam as malas e saem de madrugada", "Chamam a polícia", "Enfrentam a dona da pensão", "Ficam e jogam os ossos fora"], e: "Elas fogem antes que o anão fique pronto, deixando a porta aberta." },
 
   // ---------- A AUTORA ----------
   { c: "author", q: "Quando e onde nasceu Lygia Fagundes Telles?", o: ["19 de abril de 1918, em São Paulo", "19 de abril de 1923, no Rio de Janeiro", "3 de abril de 1918, em Recife", "1º de maio de 1930, em Belo Horizonte"], e: "Nasceu em São Paulo, em 19 de abril de 1918." },
@@ -25,7 +30,10 @@ const BANK = [
   { c: "author", q: "Qual destes livros é de Lygia Fagundes Telles?", o: ["As Meninas", "Vidas Secas", "Grande Sertão: Veredas", "Morte e Vida Severina"], e: "As Meninas (1973) é um dos seus romances mais famosos. Os outros são de Graciliano Ramos, Guimarães Rosa e João Cabral." },
   { c: "author", q: "Qual destes é um romance de Lygia?", o: ["Verão no Aquário", "A Hora da Estrela", "O Auto da Compadecida", "Tecendo a Manhã"], e: "Verão no Aquário é de 1963. Os demais pertencem a Clarice, Suassuna e João Cabral." },
   { c: "author", q: "Qual traço marca a escrita de Lygia?", o: ["Foco psicológico e o fantástico no cotidiano", "Regionalismo com dialeto sertanejo", "Poesia concreta experimental", "Humor popular de cordel"], e: "Ela olha para o interior das personagens e deixa o estranho entrar pela fresta." },
-  { c: "author", q: "Com qual período literário brasileiro a obra de Lygia dialoga?", o: ["Modernismo pós-1945", "Romantismo", "Barroco", "Realismo do século XIX"], e: "Ela dialoga com o período pós-1945, mas tem projeto estético próprio." }
+  { c: "author", q: "Com qual período literário brasileiro a obra de Lygia dialoga?", o: ["Modernismo pós-1945", "Romantismo", "Barroco", "Realismo do século XIX"], e: "Ela dialoga com o período pós-1945, mas tem projeto estético próprio." },
+  { c: "author", q: "Qual conto de Lygia foi premiado num concurso internacional de escritoras, na França?", o: ["Antes do Baile Verde", "As formigas", "Tigrela", "A Sauna"], e: "O conto que dá título a Antes do Baile Verde (1970) foi premiado na França." },
+  { c: "author", q: "Com quem Lygia escreveu o roteiro de cinema Capitu?", o: ["Paulo Emílio Sales Gomes", "Mário de Andrade", "Oswald de Andrade", "Carlos Drummond de Andrade"], e: "Paulo Emílio Sales Gomes, crítico de cinema, foi seu segundo marido e fundador da Cinemateca Brasileira." },
+  { c: "author", q: "Em que obra de Machado de Assis se baseia o roteiro de Capitu?", o: ["Dom Casmurro", "Memórias Póstumas de Brás Cubas", "Quincas Borba", "A Moreninha"], e: "Capitu é uma adaptação de Dom Casmurro. A Moreninha é de Joaquim Manuel de Macedo." },
 ];
 
 const $ = s => document.querySelector(s);
