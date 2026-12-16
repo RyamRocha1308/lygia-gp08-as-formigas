@@ -3,6 +3,7 @@
    Para testar no computador, abra a página com ?compat no endereço. */
 (function () {
   var d = document.documentElement;
+  try { if (localStorage.getItem("gp08-theme") === "light") d.className += " light"; } catch (e) {}
   var force = /[?&]compat/.test(location.search);
   var ok = function (p, v) { try { return !!(window.CSS && CSS.supports && CSS.supports(p, v)); } catch (e) { return false; } };
   if (force || !ok("aspect-ratio", "1 / 1")) d.className += " no-ar";

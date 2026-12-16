@@ -432,3 +432,83 @@ button,a{touch-action:manipulation}
 .cell{display:block;width:100%;min-width:0;margin:0;-webkit-appearance:none;appearance:none;border-radius:0;text-align:left;font-size:inherit;line-height:0}
 .cell .cv{line-height:normal}
 .cv img,.cv svg{display:block}
+
+/* ===== Menu "Mais" (popover estilo Instagram) ===== */
+button.sl-item{width:100%;font:inherit;text-align:left;background:none;border:0;color:#f5f5f5;cursor:pointer}
+.mp-back-layer{position:fixed;top:0;right:0;bottom:0;left:0;z-index:58;background:transparent}
+.menu-pop{position:fixed;z-index:60;width:266px;max-width:calc(100vw - 16px);background:#262626;color:#f5f5f5;border-radius:16px;padding:8px;box-shadow:0 0 10px rgba(255,255,255,.08),0 6px 28px rgba(0,0,0,.65);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.95rem}
+.mp-item{display:flex;align-items:center;gap:12px;width:100%;padding:15px 14px;border-radius:8px;color:inherit;text-decoration:none;text-align:left;font:inherit;background:none;border:0;cursor:pointer}
+.mp-item:hover{background:#3a3a3a}
+.mp-ic{display:inline-flex;width:20px;height:20px;flex:none}
+.mp-ic svg{width:20px;height:20px}
+.mp-sep{height:6px;margin:4px -8px;background:#1a1a1a}
+.mp-head{display:flex;align-items:center;gap:10px;padding:10px 6px 12px}
+.mp-head b{flex:1;font-weight:700;font-size:1rem}
+.mp-back{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;color:inherit;background:none;border:0;cursor:pointer}
+.mp-back svg{width:20px;height:20px}
+.mp-switch{justify-content:space-between}
+.mp-knobwrap{position:relative;flex:none;width:44px;height:26px;border-radius:13px;background:#555;transition:background .2s}
+.mp-knobwrap i{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.mp-switch[aria-checked="true"] .mp-knobwrap{background:#0095f6}
+.mp-switch[aria-checked="true"] .mp-knobwrap i{transform:translateX(18px)}
+
+/* ===== Aparência clara ===== */
+html.light body{background:#fff}
+html.light .phone{background:#fff;color:#262626;border-left-color:#dbdbdb;border-right-color:#dbdbdb}
+html.light .topbar,html.light .icon-btn{color:#262626}
+html.light .stats div,html.light .stats b,html.light .stats span,html.light .bio{color:#262626}
+html.light .bio-cat{color:#737373}
+html.light .bio-link,html.light .bio-link svg{color:#00376b}
+html.light .btn{background:#efefef;color:#000}
+html.light .btn.primary{background:#0095f6;color:#fff}
+html.light .btn.primary.following{background:#efefef;color:#000}
+html.light .avatar{border-color:#dbdbdb}
+html.light .hl span{color:#262626}
+html.light .hl .ring{border-color:#dbdbdb}
+html.light .tabs{border-top-color:#dbdbdb}
+html.light .tab{color:#8e8e8e}
+html.light .tab.active{color:#000;border-bottom-color:#000}
+html.light .empty{color:#737373}
+html.light .bottom{background:#fff;border-top-color:#dbdbdb}
+html.light .bottom button{color:#000}
+html.light .nav-avatar{border-color:#000}
+html.light .side-l,html.light .side-r{background:#fff;color:#262626;border-color:#dbdbdb}
+html.light .sl-logo{color:#000}
+html.light .sl-item,html.light button.sl-item{color:#262626}
+html.light .sl-item:hover{background:#f2f2f2}
+html.light .sl-item .ext{color:#8e8e8e}
+html.light .rc{background:#fff;border-color:#dbdbdb}
+html.light .rc h3,html.light .rc-me b{color:#000}
+html.light .rc-row,html.light .rc-body p,html.light .rc-body blockquote{color:#262626}
+html.light .rc-row:hover{background:#f2f2f2}
+html.light .rc-row.static:hover{background:transparent}
+html.light .rc-av.ico{background:#efefef;border-color:#dbdbdb;color:#262626}
+html.light .rc-body blockquote{border-left-color:#dbdbdb}
+html.light .rc-head b{color:#737373}
+html.light .rc-head a{color:#262626}
+html.light .rc-foot{color:#8e8e8e}
+html.light .tagged-cards{color:#262626}
+html.light .tagged-cards .rc{background:#fff}
+html.light .modal.ig{background:#fff;color:#262626;border-color:#dbdbdb}
+html.light .modal.ig .close{color:#262626;text-shadow:none}
+html.light .ig-head b,html.light .ig-likes,html.light .ig-bar,html.light .ig-bar button,html.light .ig-cap,html.light .ig-cm,html.light .ig-more{color:#262626}
+html.light .ig-bar .sv.on svg{fill:#262626}
+html.light .ig-av{border-color:#dbdbdb}
+html.light .modal.ig .dots i{background:#c7c7c7}
+html.light .modal.ig .dots i.on{background:#0095f6}
+html.light .info{color:#262626}
+html.light .info h4{color:#000}
+html.light .info-sub{color:#737373}
+html.light .info ul li{border-bottom-color:#efefef}
+html.light .info ul li::before{background:#c7c7c7}
+html.light .info .note{background:#fafafa;border-color:#dbdbdb;color:#444}
+html.light .info-src{color:#737373;border-top-color:#dbdbdb}
+html.light .info a{color:#00376b}
+html.light .tl{border-left-color:#dbdbdb}
+html.light .tl li::before{background:#fff}
+html.light .menu-pop{background:#fff;color:#262626;box-shadow:0 0 5px rgba(0,0,0,.0975),0 4px 12px rgba(0,0,0,.15)}
+html.light .mp-item:hover{background:#f2f2f2}
+html.light .mp-sep{background:#efefef}
+html.light .mp-knobwrap{background:#c7c7c7}
+/* capas dos posts mantêm a cor de texto do tema escuro mesmo no modo claro */
+html.light .cell,html.light .modal.ig .ig-media{color:#f5f5f5}
