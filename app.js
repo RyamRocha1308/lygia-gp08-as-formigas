@@ -125,8 +125,8 @@ const COMMENTS = [
 (function avatar() {
   const a = $("#avatar"), img = new Image();
   img.src = "avatar.jpg"; img.alt = "Ilustração representando Lygia Fagundes Telles";
-  img.onload = () => { a.textContent = ""; a.appendChild(img); const n = img.cloneNode(); $("#navAvatar").textContent = ""; $("#navAvatar").appendChild(n); };
-  $("#navAvatar").textContent = "👩‍🦳";
+  img.onload = () => { a.textContent = ""; a.appendChild(img); const n = img.cloneNode(); $("#navAvatar").textContent = ""; $("#navAvatar").appendChild(n); ["#sideAvatar","#rcAvatar"].forEach(s => { const t = $(s); if (t) { t.textContent = ""; t.appendChild(img.cloneNode()); } }); };
+  $("#navAvatar").textContent = "👩‍🦳"; ["#sideAvatar","#rcAvatar"].forEach(s => { const t = $(s); if (t) t.textContent = "👩‍🦳"; });
   a.textContent = "👩‍🦳";
 })();
 
@@ -471,3 +471,6 @@ function renderComments() {
 }
 
 renderGrid(); renderHighlights();
+
+/* menu lateral: itens com data-top voltam ao topo */
+document.querySelectorAll("[data-top]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }));
