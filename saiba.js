@@ -211,6 +211,15 @@
     ["Wikipédia", "Verbete do livro", "https://pt.wikipedia.org/wiki/Semin%C3%A1rio_dos_Ratos"]
   ];
 
+  const CREDITS = [
+    ["Formiga (post 2)", "Carlos Eduardo Joos · CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Black_garden_ant_(51503768140).jpg"],
+    ["Sobrado (post 3)", "paulisson miura · CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Sobrado_do_Beco_Alto_(Cuiab%C3%A1_-_MT)_(8451470449).jpg"],
+    ["Lygia em 1945 (post 7)", "Domínio público", "https://commons.wikimedia.org/wiki/File:Lygia_Fagundes_Telles_em_1945.jpg"],
+    ["Capa de Porão e Sobrado (post 7)", "Gvfranca · CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Capa_de_Por%C3%A3o_e_Sobrado,_de_Lygia_Fagundes_Telles.jpg"],
+    ["Com Hilda Hilst (post 7)", "Autor desconhecido · domínio público", "https://commons.wikimedia.org/wiki/File:Lygia_Fagundes_Telles_with_Hilda_Hilst.jpg"],
+    ["Lygia em 2011 (post 7)", "Ministério da Cultura · CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Lygia_F_Telles_-_Ana_de_Hollanda_-_MinC_(7)_(cropped).jpg"]
+  ];
+
   let fi = 0, qi = 0, ci = 0;
   const cycle = (box, arr, i, fn) => { box.classList.remove("swap"); void box.offsetWidth; box.innerHTML = fn(arr[i]); box.classList.add("swap"); };
 
@@ -229,6 +238,9 @@
         <button class="rc-next" data-n="critic">Outra opinião ›</button></section>
       <section class="rc"><h3>Para ler mais</h3>
         ${LINKS.map(([t, s, u]) => `<a class="rc-row" href="${u}" target="_blank" rel="noopener noreferrer"><span class="rc-tx"><b>${t}</b><small>${s}</small></span><span class="rc-go">Abrir</span></a>`).join("")}
+      </section>
+      <section class="rc"><h3>Créditos das imagens</h3>
+        ${CREDITS.map(([t, s, u]) => `<a class="rc-row" href="${u}" target="_blank" rel="noopener noreferrer"><span class="rc-tx"><b>${t}</b><small>${s}</small></span><span class="rc-go">Ver</span></a>`).join("")}
       </section>
       <section class="rc"><h3>Sobre o trabalho</h3>
         <div class="rc-row static"><span class="rc-tx"><b>Grupo 8 (GP 08)</b><small>Informática · 3ª série</small></span></div>

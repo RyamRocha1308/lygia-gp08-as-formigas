@@ -22,11 +22,11 @@ const POSTS = [
     slides: [{ img: "imagens/3.jpg" }, { img: "imagens/1.jpg" }, { img: "imagens/5.jpg" }, { img: "imagens/4.jpg" }, { img: "imagens/6.jpg" }],
     caption: "Lygia Fagundes Telles nasceu em São Paulo e se tornou uma das maiores vozes da prosa brasileira. Seus contos e romances olham para a intimidade, a memória e as relações humanas — e, às vezes, deixam o fantástico entrar pela fresta. Pós-1945, mas com um projeto estético só dela. Arraste para ver as fotos. <small>Fotos " + FOTOS_FONTE + "</small>",
     art: "Quem foi Lygia?", emoji: "👩‍🦳" },
-  { id: 2, theme: "green", title: "As <em>Formigas</em>", sub: "Conto publicado em Seminário dos Ratos, 1977", icon: "🐜", type: "single",
-    caption: "“As formigas” faz parte de Seminário dos Ratos (1977), livro em que o cotidiano é rachado por situações estranhas. Aqui, o estranho chega devagar, pelo chão do quarto.",
+  { id: 2, theme: "photo", photo: "imagens/commons/formiga.jpg", photoAlt: "Foto ilustrativa: uma formiga preta sobre um galho verde", title: "As <em>Formigas</em>", sub: "Conto publicado em Seminário dos Ratos, 1977", icon: "🐜", type: "single",
+    caption: "“As formigas” faz parte de Seminário dos Ratos (1977), livro em que o cotidiano é rachado por situações estranhas. Aqui, o estranho chega devagar, pelo chão do quarto. <small>Foto ilustrativa: Carlos Eduardo Joos, Wikimedia Commons, CC BY 2.0.</small>",
     art: "As Formigas", emoji: "🐜" },
-  { id: 3, theme: "dark", title: "Duas estudantes, <em>um mistério</em>", icon: "🏚️", type: "single",
-    caption: "Ao anoitecer, duas estudantes sem muito dinheiro chegam a uma pensão num velho sobrado de janelas ovaladas, “iguais a dois olhos tristes”. O quarto fica no sótão, com o teto tão baixo que parte dele só se alcança de gatinhas. O espaço já diz muito: a casa é quase uma personagem, e o ambiente prepara o medo antes de qualquer fato estranho.",
+  { id: 3, theme: "photo", photo: "imagens/commons/sobrado.jpg", photoAlt: "Foto ilustrativa: fachada de um sobrado antigo, com janelas de madeira vermelhas", title: "Duas estudantes, <em>um mistério</em>", icon: "🏚️", type: "single",
+    caption: "Ao anoitecer, duas estudantes sem muito dinheiro chegam a uma pensão num velho sobrado de janelas ovaladas, “iguais a dois olhos tristes”. O quarto fica no sótão, com o teto tão baixo que parte dele só se alcança de gatinhas. O espaço já diz muito: a casa é quase uma personagem, e o ambiente prepara o medo antes de qualquer fato estranho. <small>Foto ilustrativa (sobrado em Cuiabá): paulisson miura, Wikimedia Commons, CC BY 2.0.</small>",
     art: "O quarto no sobrado", emoji: "🏚️" },
   { id: 4, theme: "paper", title: "O olhar da <em>narradora</em>", icon: "🖋️", type: "single",
     caption: "A história é contada em primeira pessoa por uma das estudantes, que cursa Direito. Ela tem medo: abraça o ursinho de pelúcia, diz ter nojo de osso e sonha com o anão. A prima, que estuda Medicina, é a curiosa e racional. Só sabemos o que a narradora vê e sente, e é por esse filtro que o leitor decide se acredita ou não.",
@@ -42,14 +42,18 @@ const POSTS = [
       { h: "Leitura possível", t: "As formigas montam um esqueleto, como um filme de morte passado ao contrário. Podem sugerir o que persiste e trabalha sob a superfície: a morte, a memória, o que não se resolve. E você, o que vê?" }
     ] },
   { id: 7, theme: "paper", title: "Uma vida em <em>capítulos</em>", icon: "⏳", type: "carousel",
-    caption: "Linha do tempo: de São Paulo ao século XXI. Lygia viveu 103 anos e escreveu por mais de seis décadas. Passe os slides e veja onde “As formigas” entra nessa história. <small>Fontes: ABL e Wikipédia.</small>",
+    caption: "Linha do tempo: de São Paulo ao século XXI. Lygia viveu 103 anos e escreveu por mais de seis décadas. Passe os slides e veja onde “As formigas” entra nessa história. <small>Fontes: ABL e Wikipédia. Imagens: Wikimedia Commons (créditos em cada foto).</small>",
     slides: [
       { h: "1918", t: "Lygia Fagundes Telles nasce em São Paulo, em 19 de abril. Cresce em cidades do interior paulista, onde o pai trabalhava como promotor." },
+      { img: "imagens/commons/lygia-1945.jpg", cap: "Lygia em 1945", credit: "Domínio público · Wikimedia Commons", alt: "Retrato em preto e branco de Lygia Fagundes Telles jovem, em 1945" },
       { h: "Formação", t: "Estuda Direito no Largo de São Francisco, em São Paulo. A literatura vira o centro da vida: estreia aos 20 anos, com o livro de contos <mark>Porão e Sobrado</mark> (1938)." },
+      { img: "imagens/commons/porao-e-sobrado.jpg", fit: true, cap: "Porão e Sobrado (1938)", credit: "Foto da capa: Gvfranca · CC BY-SA 4.0 · Wikimedia Commons", alt: "Capa do livro Porão e Sobrado, de Lygia Fagundes", },
       { h: "1954", t: "Publica <mark>Ciranda de Pedra</mark>, seu primeiro romance, que a torna conhecida em todo o país." },
+      { img: "imagens/commons/lygia-hilst.jpg", cap: "Com a amiga Hilda Hilst, por volta de 1960", credit: "Autor desconhecido · domínio público · Wikimedia Commons", alt: "Fotografia antiga de duas mulheres em traje de festa: Lygia Fagundes Telles e Hilda Hilst" },
       { h: "1973", t: "Publica o romance <mark>As Meninas</mark>, premiado com o Jabuti, o Coelho Neto (ABL) e o prêmio da APCA." },
       { h: "1977", t: "Publica <mark>Seminário dos Ratos</mark>, livro de contos que inclui “As formigas”: o fantástico rachando o cotidiano." },
       { h: "Reconhecimento", t: "Ocupa a Cadeira 16 da Academia Brasileira de Letras (posse em 1987) e recebe o Prêmio Camões, o maior da língua portuguesa, em 2005." },
+      { img: "imagens/commons/lygia-minc.jpg", cap: "Lygia em 2011", credit: "Ministério da Cultura · CC BY 2.0 · Wikimedia Commons", alt: "Retrato de Lygia Fagundes Telles idosa, sorrindo, em 2011" },
       { h: "2022", t: "Morre em São Paulo, em 3 de abril, aos 103 anos — deixando uma obra que continua sendo lida e relida." }
     ] },
   { id: 8, theme: "green", title: "Quem habita o <em>sobrado?</em>", icon: "🕯️", type: "carousel",
@@ -180,7 +184,7 @@ const DECOR = {
 };
 function cover(p, num) {
   const ctx = p.type === "carousel" && num ? `<span class="cv-count">1/${p.slides.length + 1}</span>` : "";
-  if (p.photo) return `<div class="cv t-photo"><img class="ph" src="${p.photo}" alt="Retrato de Lygia Fagundes Telles"><div class="cv-t">${p.title}</div>${ctx}</div>`;
+  if (p.photo) return `<div class="cv t-photo"><img class="ph" src="${p.photo}" alt="${p.photoAlt || "Retrato de Lygia Fagundes Telles"}"><div class="cv-t">${p.title}${p.sub ? `<small>${p.sub}</small>` : ""}</div>${ctx}</div>`;
   return `<div class="cv t-${p.theme}${p.id === 1 ? " left" : ""}"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">${DECOR[p.id]()}</svg>
     <div class="cv-t">${p.title}${p.sub ? `<small>${p.sub}</small>` : ""}</div>
     <img src="img/post-${p.id}.jpg" alt="" onerror="this.remove()">${ctx}</div>`;
@@ -260,7 +264,7 @@ function openPost(p) {
 }
 function openCarousel(p) {
   let i = 0;
-  const all = [cover(p, true), ...p.slides.map(s => s.img ? `<div class="cv photo-slide"><img class="ph" src="${s.img}" alt="Retrato de Lygia Fagundes Telles"></div>` : `<div class="cv t-paper slide-card"><div class="sc"><b>${s.h}</b><br><br>${s.t}${s.src ? `<div class="source">${s.src}</div>` : ""}</div></div>`)];
+  const all = [cover(p, true), ...p.slides.map(s => s.img ? `<div class="cv photo-slide${s.fit ? " fit" : ""}"><img class="ph" src="${s.img}" alt="${s.alt || "Retrato de Lygia Fagundes Telles"}">${s.cap ? `<div class="ph-cap"><b>${s.cap}</b>${s.credit ? `<small>${s.credit}</small>` : ""}</div>` : ""}</div>` : `<div class="cv t-paper slide-card"><div class="sc"><b>${s.h}</b><br><br>${s.t}${s.src ? `<div class="source">${s.src}</div>` : ""}</div></div>`)];
   const media = `<div class="carousel"><div class="slides" id="slides">${all.map(s => `<div class="slide">${s}</div>`).join("")}</div>
     <button class="car-nav prev hidden">‹</button><button class="car-nav next">›</button><span class="cv-count" id="cnt">1/${all.length}</span></div>`;
   const dots = `<div class="dots" id="dots">${all.map(() => "<i></i>").join("")}</div>`;

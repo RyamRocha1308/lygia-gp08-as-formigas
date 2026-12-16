@@ -512,3 +512,11 @@ html.light .mp-sep{background:#efefef}
 html.light .mp-knobwrap{background:#c7c7c7}
 /* capas dos posts mantêm a cor de texto do tema escuro mesmo no modo claro */
 html.light .cell,html.light .modal.ig .ig-media{color:#f5f5f5}
+
+/* legendas e créditos nas fotos */
+.cv.photo-slide.fit{background:#111}
+.cv.photo-slide.fit img.ph{object-fit:contain;object-position:50% 50%}
+.ph-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:40px 14px 12px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.85));color:#fff;text-align:left;line-height:1.3;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ph-cap b{display:block;font-size:.92rem;font-weight:600}
+.ph-cap small{display:block;font-size:.68rem;opacity:.85;margin-top:2px}
+.cv.t-photo .cv-t small{display:block;font-size:.42em;margin-top:.5em;opacity:.95;font-weight:400}
