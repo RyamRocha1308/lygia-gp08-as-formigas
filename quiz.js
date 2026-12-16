@@ -1,4 +1,7 @@
 "use strict";
+// localStorage pode falhar no Safari (modo privado): nunca deixar isso derrubar o quiz
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+
 /* Quiz GP 08 — As formigas & Lygia Fagundes Telles
    Cada pergunta: c = categoria, q = enunciado, o = opções (a[0] é a correta), e = explicação. */
 const BANK = [
@@ -34,7 +37,7 @@ let Q = [], i = 0, score = 0, streak = 0, bestStreak = 0, t = 0, timer = null, m
 function show(id) { ["start", "play", "end"].forEach(s => $("#" + s).classList.toggle("hidden", s !== id)); }
 function key(m) { return "gp08-best-" + m; }
 function renderBest() {
-  const b = ["all", "book", "author"].map(m => [m, localStorage.getItem(key(m))]).filter(x => x[1]);
+  const b = ["all", "book", "author"].map(m => [m, store.get(key(m))]).filter(x => x[1]);
   $("#best").textContent = b.length ? "Seu melhor: " + b.map(([m, v]) => ({ all: "Completo", book: "O conto", author: "A autora" }[m]) + " " + v).join(" • ") : "";
 }
 
@@ -90,8 +93,8 @@ function finish() {
     : ["As formigas te pegaram 😅", "Leia “As formigas” com calma e tente de novo."];
   $("#rank").textContent = rank; $("#rankMsg").textContent = msg + (bestStreak >= 3 ? ` Maior sequência: ${bestStreak} 🔥` : "");
   $("#pts").textContent = score; $("#tot").textContent = Q.length;
-  const prev = parseInt(localStorage.getItem(key(mode))) || 0;
-  if (score > prev) localStorage.setItem(key(mode), `${score}/${Q.length}`);
+  const prev = parseInt(store.get(key(mode))) || 0;
+  if (score > prev) store.set(key(mode), `${score}/${Q.length}`);
   const r = $("#review"); r.innerHTML = "";
   if (!wrong.length) r.innerHTML = '<div class="good">Nenhum erro! 🎉</div>';
   wrong.forEach(w => { const d = document.createElement("div"); d.className = "bad"; d.innerHTML = `<b>${w.q}</b><br>Resposta certa: ${w.right}`; r.appendChild(d); });

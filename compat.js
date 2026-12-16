@@ -26,3 +26,16 @@
     ask();
   });
 })();
+
+/* Aviso de erro visível (ajuda a diagnosticar em celulares: tire um print e envie ao grupo) */
+window.addEventListener("error", function (e) {
+  try {
+    var b = document.getElementById("errbar");
+    if (!b) {
+      b = document.createElement("div"); b.id = "errbar";
+      b.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:99;background:#8c1d2b;color:#fff;font:12px/1.4 sans-serif;padding:6px 10px";
+      (document.body || document.documentElement).appendChild(b);
+    }
+    b.textContent = "Erro ao carregar: " + (e.message || "desconhecido") + " (" + String(e.filename || "").split("/").pop() + ":" + (e.lineno || "?") + ")";
+  } catch (x) {}
+});

@@ -426,3 +426,9 @@ button,a{touch-action:manipulation}
   .stats b{font-size:.9rem}
   .bio,.actions,.highlights{padding-left:10px;padding-right:10px}
 }
+
+/* ===== Safari/iOS: botões da grade e colunas ===== */
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cell{display:block;width:100%;min-width:0;margin:0;-webkit-appearance:none;appearance:none;border-radius:0;text-align:left;font-size:inherit;line-height:0}
+.cell .cv{line-height:normal}
+.cv img,.cv svg{display:block}
