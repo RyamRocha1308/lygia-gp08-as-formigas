@@ -185,17 +185,24 @@ function cover(p, num) {
 }
 
 /* ---------- GRADE ---------- */
+// Célula da grade: <div> em vez de <button>, porque no Safari/iOS o botão encolhe ao conteúdo e a capa ficava com largura 0.
+function cellEl(p) {
+  const c = el("div", "cell", cover(p));
+  c.setAttribute("role", "button"); c.setAttribute("tabindex", "0"); c.setAttribute("aria-label", "Abrir publicação: " + p.title.replace(/<[^>]+>/g, ""));
+  c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); c.click(); } });
+  return c;
+}
 function renderGrid() {
   const g = $("#grid");
   POSTS.forEach(p => {
-    const c = el("button", "cell", cover(p));
+    const c = cellEl(p);
     if (p.type === "reel") c.insertAdjacentHTML("beforeend", '<span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 8.5h18M9 3l3 5.5M15 3l3 5.5"/><path d="m10.5 12.5 4 2.5-4 2.5z" fill="#fff"/></svg></span>');
     if (p.type === "carousel") c.insertAdjacentHTML("beforeend", '<span class="badge"><svg viewBox="0 0 24 24" fill="#fff"><rect x="8" y="2" width="14" height="14" rx="3"/><path d="M4 7v11a3 3 0 0 0 3 3h11" fill="none" stroke="#fff" stroke-width="2"/></svg></span>');
     c.onclick = () => openPost(p);
     g.appendChild(c);
   });
   const r = $("#reels");
-  POSTS.filter(p => p.type === "reel").forEach(p => { const c = el("button", "cell", cover(p)); c.onclick = () => openPost(p); r.appendChild(c); });
+  POSTS.filter(p => p.type === "reel").forEach(p => { const c = cellEl(p); c.onclick = () => openPost(p); r.appendChild(c); });
   $("#nPosts").textContent = POSTS.length;
 }
 
