@@ -292,7 +292,6 @@ function openQuiz() {
   };
   render();
 }
-$("#quizBanner").onclick = openQuiz;
 
 /* ---------- STORIES ---------- */
 const storyOv = $("#storyOverlay");
@@ -361,4 +360,4 @@ function renderComments() {
   });
 }
 
-renderGrid(); renderHighlights(); renderComments();
+renderGrid(); renderHighlights();
