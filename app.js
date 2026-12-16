@@ -14,9 +14,13 @@ const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls)
 // TROQUE o trecho abaixo pelo trecho real do conto, com a edição e a página.
 const EDICAO = "TELLES, Lygia Fagundes. Seminário dos Ratos. [preencher: editora, ano, página]";
 
+// TROQUE pela fonte/crédito real das fotos da pasta imagens (autor, acervo ou site).
+const FOTOS_FONTE = "[preencher: fonte das fotos]";
+
 const POSTS = [
-  { id: 1, theme: "paper", title: "Quem foi <em>Lygia?</em>", icon: "✒️", type: "single",
-    caption: "Lygia Fagundes Telles nasceu em São Paulo e se tornou uma das maiores vozes da prosa brasileira. Seus contos e romances olham para a intimidade, a memória e as relações humanas — e, às vezes, deixam o fantástico entrar pela fresta. Pós-1945, mas com um projeto estético só dela.",
+  { id: 1, theme: "photo", photo: "imagens/2.jpg", title: "Quem foi <em>Lygia?</em>", icon: "✒️", type: "carousel",
+    slides: [{ img: "imagens/1.jpg" }, { img: "imagens/3.jpg" }, { img: "imagens/4.jpg" }],
+    caption: "Lygia Fagundes Telles nasceu em São Paulo e se tornou uma das maiores vozes da prosa brasileira. Seus contos e romances olham para a intimidade, a memória e as relações humanas — e, às vezes, deixam o fantástico entrar pela fresta. Pós-1945, mas com um projeto estético só dela. Arraste para ver as fotos. <small>Fotos: " + FOTOS_FONTE + "</small>",
     art: "Quem foi Lygia?", emoji: "👩‍🦳" },
   { id: 2, theme: "green", title: "As <em>Formigas</em>", sub: "Conto publicado em Seminário dos Ratos, 1977", icon: "🐜", type: "single",
     caption: "“As formigas” faz parte de Seminário dos Ratos (1977), livro em que o cotidiano é rachado por situações estranhas. Aqui, o estranho chega devagar, pelo chão do quarto.",
@@ -174,6 +178,7 @@ const DECOR = {
 };
 function cover(p, num) {
   const ctx = p.type === "carousel" && num ? `<span class="cv-count">1/${p.slides.length + 1}</span>` : "";
+  if (p.photo) return `<div class="cv t-photo"><img class="ph" src="${p.photo}" alt="Retrato de Lygia Fagundes Telles"><div class="cv-t">${p.title}</div>${ctx}</div>`;
   return `<div class="cv t-${p.theme}${p.id === 1 ? " left" : ""}"><svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">${DECOR[p.id]()}</svg>
     <div class="cv-t">${p.title}${p.sub ? `<small>${p.sub}</small>` : ""}</div>
     <img src="img/post-${p.id}.jpg" alt="" onerror="this.remove()">${ctx}</div>`;
@@ -246,7 +251,7 @@ function openPost(p) {
 }
 function openCarousel(p) {
   let i = 0;
-  const all = [cover(p, true), ...p.slides.map(s => `<div class="cv t-paper slide-card"><div class="sc"><b>${s.h}</b><br><br>${s.t}${s.src ? `<div class="source">${s.src}</div>` : ""}</div></div>`)];
+  const all = [cover(p, true), ...p.slides.map(s => s.img ? `<div class="cv photo-slide"><img class="ph" src="${s.img}" alt="Retrato de Lygia Fagundes Telles"></div>` : `<div class="cv t-paper slide-card"><div class="sc"><b>${s.h}</b><br><br>${s.t}${s.src ? `<div class="source">${s.src}</div>` : ""}</div></div>`)];
   const media = `<div class="carousel"><div class="slides" id="slides">${all.map(s => `<div class="slide">${s}</div>`).join("")}</div>
     <button class="car-nav prev hidden">‹</button><button class="car-nav next">›</button><span class="cv-count" id="cnt">1/${all.length}</span></div>`;
   const dots = `<div class="dots" id="dots">${all.map(() => "<i></i>").join("")}</div>`;
