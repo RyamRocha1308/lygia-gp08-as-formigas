@@ -296,9 +296,11 @@ function openQuiz() {
 /* ---------- STORIES ---------- */
 const storyOv = $("#storyOverlay");
 let sList = [], sIdx = 0, sTimer = null;
-function openStories(name, list) {
+function openStories(name, list, bg) {
   sList = list; sIdx = 0;
-  $("#storyTitle").textContent = name;
+  $("#story").style.background = bg || "";
+  $("#storyAv").innerHTML = $("#avatar").innerHTML;
+  $("#storyTitle").textContent = "lygia.fagundes.telles_gp08 • " + name;
   $("#bars").innerHTML = list.map(() => "<div><i></i></div>").join("");
   storyOv.classList.remove("hidden"); document.body.style.overflow = "hidden";
   showStory();
@@ -340,11 +342,18 @@ function prevStory() { if (sIdx > 0) sIdx--; showStory(); }
 $("#tapNext").onclick = nextStory; $("#tapPrev").onclick = prevStory; $("#closeStory").onclick = closeStory;
 storyOv.addEventListener("click", e => { if (e.target === storyOv) closeStory(); });
 
+const HL_STYLE = {
+  Vida:   { bg: "linear-gradient(145deg,#e9cfa5,#b58a5a)", art: `<g fill="#2a1a12"><circle cx="32" cy="25" r="9" fill="#e9cfa5" stroke="#2a1a12" stroke-width="2.4"/><path d="M22 24c-2-9 5-14 11-13 7 1 10 8 8 15-1-6-5-9-9-9s-8 3-10 7Z"/><path d="M12 56c0-12 8-18 20-18s20 6 20 18Z"/></g>` },
+  Obras:  { bg: "linear-gradient(145deg,#2f4a38,#16221a)", art: `<g stroke="#f1e4cf" stroke-width="2.2" stroke-linejoin="round"><rect x="12" y="38" width="40" height="9" rx="2" fill="#8c1d2b"/><rect x="16" y="28" width="34" height="9" rx="2" fill="#d9b88f"/><rect x="11" y="18" width="38" height="9" rx="2" fill="#e07a7a" transform="rotate(-4 30 22)"/><path d="M18 42.5h28M22 32.5h22" stroke="#2a1a12" stroke-width="1.6" fill="none"/></g>` },
+  Estilo: { bg: "linear-gradient(145deg,#4a2a22,#150e0b)", art: `<g stroke-linecap="round" stroke-linejoin="round"><path d="M50 10C36 10 24 22 22 40c10-2 24-10 28-30Z" fill="#d9b88f" stroke="#f1e4cf" stroke-width="2"/><path d="M48 12 20 46" stroke="#8c1d2b" stroke-width="2.4" fill="none"/><path d="M20 46l-3 6" stroke="#f1e4cf" stroke-width="2.4" fill="none"/><path d="M16 56h28" stroke="#f1e4cf" stroke-width="2.4" fill="none"/></g>` },
+  Quiz:   { bg: "linear-gradient(145deg,#a3283a,#4a0d15)", art: `<g fill="#f1e4cf" stroke="#f1e4cf" stroke-width="2" stroke-linecap="round"><ellipse cx="32" cy="22" rx="4" ry="5"/><ellipse cx="32" cy="31" rx="3.4" ry="5"/><ellipse cx="32" cy="44" rx="6" ry="8"/><path fill="none" d="M30 17 25 10M34 17 39 10M29 29 18 25M35 29 46 25M29 33 17 38M35 33 47 38M30 49 22 56M34 49 42 56"/></g>` }
+};
 function renderHighlights() {
   const h = $("#highlights");
   HIGHLIGHTS.forEach(x => {
-    const b = el("button", "hl", `<div class="ring"><div>${x.emoji}</div></div>${x.name}`);
-    b.onclick = () => openStories(x.name, x.stories === "quiz" ? STORIES_QUIZ : x.stories.map(s => ({ type: "text", ...s })));
+    const st = HL_STYLE[x.name];
+    const b = el("button", "hl", `<div class="ring"><div class="hl-cv" style="background:${st.bg}"><svg viewBox="0 0 64 64">${st.art}</svg><img src="img/destaque-${x.name.toLowerCase()}.jpg" alt="" onerror="this.remove()"></div></div><span>${x.name}</span>`);
+    b.onclick = () => openStories(x.name, x.stories === "quiz" ? STORIES_QUIZ : x.stories.map(s => ({ type: "text", ...s })), st.bg);
     h.appendChild(b);
   });
 }
