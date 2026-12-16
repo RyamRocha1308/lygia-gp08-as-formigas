@@ -59,23 +59,44 @@ const POSTS = [
 ];
 
 const HIGHLIGHTS = [
-  { name: "Vida", emoji: "⌨️", stories: [
-      { h: "Vida", t: "Nascida em São Paulo, Lygia cresceu entre cidades do interior paulista e a capital. Formou-se em Direito e se consolidou como escritora." },
-      { h: "Reconhecimento", t: "Membro da Academia Brasileira de Letras e vencedora de importantes prêmios literários. (Conferir lista e datas na pesquisa do grupo.)" }] },
-  { name: "Obras", emoji: "📚", stories: [
-      { h: "Romances", t: "Ciranda de Pedra • Verão no Aquário • As Meninas" },
-      { h: "Contos", t: "Antes do Baile Verde • Seminário dos Ratos (1977), onde está “As formigas” • Venha ver o pôr do sol" }] },
-  { name: "Estilo", emoji: "🪶", stories: [
-      { h: "Psicológico", t: "O foco está no que as personagens sentem e escondem." },
-      { h: "Fantástico", t: "O estranho entra no cotidiano sem aviso — e fica." },
-      { h: "Linguagem", t: "Precisa, sugestiva, cheia de detalhes que pesam mais do que parecem." }] },
-  { name: "Quiz", emoji: "🐜", stories: "quiz" }
+  { name: "Vida", stories: [
+    { k: "VIDA • 1918", h: "Nascida em São Paulo", t: "Lygia Fagundes Telles nasceu em 19 de abril de 1918, em São Paulo. Cresceu entre a capital e cidades do interior paulista, e esse olhar sobre casas, famílias e silêncios aparece em toda a sua obra.", art: "city" },
+    { k: "FORMAÇÃO", h: "Direito no Largo de São Francisco", t: "Estudou Direito, mas a literatura nunca saiu de cena. Foi como escritora, e não como advogada, que ela ficou conhecida no Brasil e no mundo.", art: "law" },
+    { k: "ESTREIA", h: "Escrever desde muito jovem", t: "Começou a publicar ainda na juventude, com livros de contos, e seguiu escrevendo por mais de sete décadas. Romances, contos e crônicas.", art: "typewriter" },
+    { k: "CONSAGRAÇÃO", h: "Academia Brasileira de Letras", t: "Lygia ocupou uma cadeira na Academia Brasileira de Letras e recebeu prêmios importantes, entre eles os Jabuti.", art: "laurel" },
+    { k: "2005", h: "Prêmio Camões", t: "Em 2005 recebeu o Prêmio Camões, o mais importante da língua portuguesa, pelo conjunto da obra.", art: "medal" },
+    { k: "2022", h: "103 anos de literatura", t: "Morreu em São Paulo, em 3 de abril de 2022, aos 103 anos. Deixou livros que continuam sendo lidos nas escolas e nas casas.", art: "candle" }
+  ] },
+  { name: "Obras", stories: [
+    { k: "ROMANCES", h: "Três portas de entrada", t: "<b>Ciranda de Pedra</b> (1954), <b>Verão no Aquário</b> (1963) e <b>As Meninas</b> (1973): romances que olham para a intimidade e os conflitos de personagens quase sempre jovens.", art: "novels" },
+    { k: "CONTOS", h: "A força do conto", t: "<b>Antes do Baile Verde</b> (1970) e <b>Seminário dos Ratos</b> (1977) reúnem contos em que o cotidiano esconde algo estranho, cruel ou inexplicável.", art: "tales" },
+    { k: "ROMANCE • 1973", h: "As Meninas", t: "Três jovens dividem um pensionato em São Paulo, em plena ditadura. É um dos livros mais conhecidos de Lygia e retrata a vida de mulheres de gerações novas.", art: "girls3" },
+    { k: "O NOSSO LIVRO • 1977", h: "Seminário dos Ratos", t: "É aqui que mora <b>“As formigas”</b>, conto que o GP 08 apresenta. O livro mistura o realismo do dia a dia com o fantástico.", art: "bookant" },
+    { k: "CONEXÃO", h: "Lygia na sala de aula", t: "O Grupo 7 apresenta <b>“Venha ver o pôr do sol”</b>, outro conto da autora. Compare: dois contos, dois medos, o mesmo olhar sobre o que o cotidiano esconde.", art: "sunset" }
+  ] },
+  { name: "Estilo", stories: [
+    { k: "TRAÇO 1", h: "Foco psicológico", t: "Lygia olha para dentro das personagens: medos, desejos, lembranças e o que elas preferem não dizer.", art: "eye" },
+    { k: "TRAÇO 2", h: "O fantástico no cotidiano", t: "O estranho entra sem aviso, por uma porta entreaberta, e não pede licença nem explicação. O leitor fica entre acreditar e duvidar.", art: "door" },
+    { k: "TRAÇO 3", h: "Sugerir, não explicar", t: "Frases curtas, detalhes pequenos e muitos não ditos. Muitas vezes o que não aparece no texto pesa mais do que o que aparece.", art: "whisper" },
+    { k: "TRAÇO 4", h: "Casas, quartos, espaços", t: "Sobrados, pensões e quartos alugados são lugares que guardam histórias. Em Lygia, o espaço é quase uma personagem.", art: "house" },
+    { k: "PÓS-1945", h: "Um projeto só dela", t: "A obra dialoga com a literatura brasileira pós-1945, mas segue um caminho próprio: Lygia não escreve como Clarice, nem como Guimarães Rosa, nem como João Cabral.", art: "paths" }
+  ] },
+  { name: "O conto", stories: [
+    { k: "AS FORMIGAS", h: "Duas estudantes, um quarto", t: "Duas jovens estudantes alugam um quarto num velho sobrado. A situação parece simples e comum, e é daí que o mistério começa.", art: "girlshouse" },
+    { k: "NARRAÇÃO", h: "Quem conta a história?", t: "Uma das jovens narra em <b>1ª pessoa</b>. Só sabemos o que ela vê e sente, e é por isso que o leitor sente o medo junto com ela.", art: "eye" },
+    { k: "ESPAÇO", h: "O sobrado fala", t: "Um prédio velho e um quarto apertado criam o clima de tensão antes mesmo de algo acontecer. O ambiente é parte da história.", art: "house" },
+    { k: "AS FORMIGAS", h: "Pequenas, muitas, silenciosas", t: "Elas não gritam, não atacam, só aparecem. O medo vem do acúmulo de pequenos sinais, e não de um grande susto.", art: "trail" },
+    { k: "GÊNERO", h: "Quando o fantástico invade o real", t: "Nada é explicado com todas as letras. O estranho entra no cotidiano e fica, e esse é o jeito de Lygia contar.", art: "door" },
+    { k: "LEITURA POSSÍVEL", h: "O que elas simbolizam?", t: "Uma interpretação: o que persiste debaixo da superfície, como a memória, a morte e o que não se resolve. É uma leitura, e a sua pode ser outra.", art: "question" }
+  ] },
+  { name: "Quiz", stories: "quiz" }
 ];
 
 const STORIES_QUIZ = [
-  { type: "poll", h: "ENQUETE", q: "Você dormiria nesse quarto?", opts: ["Sim, sem medo 😎", "Só de luz acesa 💡", "Nem pensar 🏃"], fake: [18, 41, 41] },
-  { type: "ask", h: "CAIXA DE PERGUNTAS", q: "O que você acha que as formigas representam?" },
-  { type: "read", h: "LEITURA DRAMATIZADA", lines: ["Era um quarto simples, num sobrado antigo…", "As duas estudantes não sabiam ainda…", "…o que se movia, bem baixinho, pelo chão."], note: "(Fala FICCIONAL do grupo. Substitua por trecho fiel do livro.)" }
+  { type: "poll", k: "ENQUETE", h: "Você dormiria nesse quarto?", art: "house", opts: ["Sim, sem medo 😎", "Só de luz acesa 💡", "Nem pensar 🏃"], fake: [18, 41, 41] },
+  { type: "ask", k: "CAIXA DE PERGUNTAS", h: "O que as formigas representam para você?", art: "question" },
+  { type: "read", k: "LEITURA DRAMATIZADA", h: "Ouça o clima do conto", art: "trail", lines: ["Era um quarto simples, num sobrado antigo…", "As duas estudantes não sabiam ainda…", "…o que se movia, bem baixinho, pelo chão."], note: "Texto FICCIONAL do grupo, só para criar o clima. Para citar o livro, use um trecho fiel com a edição." },
+  { type: "cta", k: "DESAFIO", h: "Pronto para decifrar o mistério?", t: "São 18 perguntas sobre o conto e sobre a autora. Quanto você acerta?", art: "bookant", link: "quiz.html", label: "Fazer o quiz agora ›" }
 ];
 
 const QUIZ = [
@@ -306,32 +327,91 @@ function openStories(name, list, bg) {
   showStory();
 }
 function closeStory() { clearTimeout(sTimer); storyOv.classList.add("hidden"); document.body.style.overflow = ""; }
+/* ---------- ILUSTRAÇÕES DOS STORIES (viewBox 300x200) ---------- */
+const C = { cream: "#f1e4cf", paper: "#e9cfa5", wine: "#c4384a", gold: "#f2b45a", rose: "#e8838a", dark: "#0b0807" };
+const rnd = (n, s) => { let x = s; return () => (x = (x * 9301 + 49297) % 233280) / 233280; };
+const lit = (list) => list.map(([x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${C.gold}"/>`).join("");
+const faceless = (x, y, s = 1, col = C.paper) => `<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-34" r="14" fill="${col}"/><path d="M-26 20C-26-10-14-18 0-18s26 8 26 38Z" fill="${col}"/></g>`;
+const bookCover = (x, y, w, h, bg, title, year, fg = C.cream) => `<g><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${bg}" stroke="${C.cream}" stroke-width="1.5"/><rect x="${x}" y="${y}" width="6" height="${h}" fill="#0004"/>
+  <text x="${x + w / 2 + 2}" y="${y + h * .38}" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" font-weight="700" fill="${fg}">${title.split("|").map((t, i) => `<tspan x="${x + w / 2 + 2}" dy="${i ? 11 : 0}">${t}</tspan>`).join("")}</text>
+  <text x="${x + w / 2 + 2}" y="${y + h - 10}" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="${fg}" opacity=".9">${year}</text></g>`;
+const ART = {
+  city: () => `<circle cx="238" cy="48" r="24" fill="${C.cream}"/><circle cx="248" cy="42" r="22" fill="#2b1810"/>
+    <g fill="#16100c" stroke="${C.paper}" stroke-width="1.6"><rect x="20" y="104" width="40" height="86"/><rect x="66" y="72" width="34" height="118"/><rect x="106" y="112" width="44" height="78"/><rect x="156" y="52" width="30" height="138"/><rect x="192" y="96" width="46" height="94"/><rect x="244" y="124" width="36" height="66"/></g>
+    ${lit([[28, 116, 8, 10], [44, 136, 8, 10], [74, 86, 8, 10], [86, 110, 8, 10], [114, 126, 8, 10], [132, 146, 8, 10], [164, 70, 8, 10], [164, 100, 8, 10], [200, 112, 8, 10], [218, 134, 8, 10], [252, 138, 8, 10]])}
+    <path d="M10 192h280" stroke="${C.paper}" stroke-width="2"/>`,
+  law: () => `<path d="M40 78 150 26 260 78Z" fill="${C.paper}" stroke="${C.cream}" stroke-width="2"/><rect x="34" y="78" width="232" height="10" fill="${C.cream}"/>
+    ${[56, 100, 144, 188, 232].map(x => `<rect x="${x}" y="92" width="16" height="82" fill="${C.paper}" stroke="${C.cream}" stroke-width="1.5"/>`).join("")}<rect x="28" y="174" width="244" height="14" fill="${C.cream}"/>
+    <circle cx="150" cy="60" r="8" fill="${C.wine}"/>`,
+  typewriter: () => `<rect x="108" y="28" width="84" height="86" fill="${C.cream}" stroke="${C.paper}" stroke-width="1.5" transform="rotate(-3 150 70)"/>
+    ${[44, 56, 68, 80, 92].map(y => `<path d="M118 ${y}h64" stroke="#8a6a50" stroke-width="2" transform="rotate(-3 150 70)"/>`).join("")}
+    <rect x="62" y="108" width="176" height="62" rx="12" fill="#1a1411" stroke="${C.paper}" stroke-width="2.5"/><rect x="80" y="100" width="140" height="16" rx="6" fill="#3a2c22" stroke="${C.paper}" stroke-width="1.5"/>
+    ${Array.from({ length: 9 }, (_, i) => `<circle cx="${84 + i * 17}" cy="136" r="5.5" fill="${C.cream}"/>`).join("")}${Array.from({ length: 8 }, (_, i) => `<circle cx="${92 + i * 17}" cy="154" r="5.5" fill="${C.cream}"/>`).join("")}`,
+  laurel: () => {
+    const leaves = Array.from({ length: 9 }, (_, i) => 105 + i * 18).map((a, i) => [a, i]);
+    const one = (A, i) => { const r = A * Math.PI / 180, x = 150 + 68 * Math.cos(r), y = 108 - 78 * Math.sin(r); return `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="13" ry="5.5" fill="${i % 2 ? C.paper : "#8fb88b"}" stroke="#0004" transform="rotate(${(-A - 90 + 180).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`; };
+    return leaves.map(([a, i]) => one(a, i)).join("") + leaves.map(([a, i]) => one(180 - a, i)).join("") +
+      `<rect x="120" y="76" width="60" height="78" rx="4" fill="${C.wine}" stroke="${C.cream}" stroke-width="2"/><path d="M132 98h36M132 112h36M132 126h24" stroke="${C.cream}" stroke-width="3" stroke-linecap="round"/>`; },
+  medal: () => `<path d="M118 14l32 56 32-56Z" fill="${C.wine}"/><path d="M130 14l20 36 20-36" fill="#8c1d2b"/><circle cx="150" cy="118" r="62" fill="${C.gold}" stroke="${C.cream}" stroke-width="4"/><circle cx="150" cy="118" r="50" fill="none" stroke="#7a4f12" stroke-width="2.5"/>
+    <text x="150" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#3a1a0c">CAMÕES</text><text x="150" y="136" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#3a1a0c">2005</text>`,
+  candle: () => `<g>${[[40, 30], [260, 40], [90, 14], [220, 20], [30, 90], [270, 100]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.2" fill="${C.cream}"/>`).join("")}</g>
+    <circle cx="150" cy="86" r="62" fill="${C.gold}" opacity=".18"/><rect x="136" y="96" width="28" height="84" rx="3" fill="${C.cream}"/><path d="M150 92V80" stroke="#3a2c22" stroke-width="2.5"/>
+    <path d="M150 38c-16 18-14 34 0 42 14-8 16-24 0-42Z" fill="${C.gold}"/><path d="M150 54c-6 8-5 15 0 18 5-3 6-10 0-18Z" fill="#fff3c9"/><rect x="108" y="178" width="84" height="8" rx="3" fill="${C.paper}"/>`,
+  novels: () => `${bookCover(30, 44, 74, 120, "#2f5d44", "Ciranda|de Pedra", "1954")}${bookCover(113, 34, 74, 130, "#1f4f6b", "Verão|no Aquário", "1963")}${bookCover(196, 44, 74, 120, "#8c1d2b", "As|Meninas", "1973")}`,
+  tales: () => `${bookCover(62, 36, 88, 132, "#3a5a2a", "Antes do|Baile Verde", "1970")}${bookCover(160, 36, 88, 132, "#5a2438", "Seminário|dos Ratos", "1977")}`,
+  girls3: () => `${faceless(80, 100, 1.5)}${faceless(150, 100, 1.5, C.cream)}${faceless(220, 100, 1.5, C.rose)}<path d="M20 176h260" stroke="${C.paper}" stroke-width="2"/>`,
+  bookant: () => `${bookCover(88, 20, 124, 170, "#5a2438", "Seminário|dos Ratos", "1977")}${ant(150, 132, 1.5, 20, C.cream)}`,
+  sunset: () => `<circle cx="150" cy="128" r="58" fill="${C.gold}"/><rect x="0" y="128" width="300" height="72" fill="#120d0a"/><path d="M60 128h180" stroke="${C.rose}" stroke-width="3"/>
+    <g fill="#120d0a">${faceless(104, 168, .8, "#120d0a")}</g><path d="M30 190h240" stroke="${C.paper}" stroke-width="2"/>${[30, 56, 244, 270].map(x => `<path d="M${x} 190v-28M${x - 8} 174h16" stroke="${C.cream}" stroke-width="3"/>`).join("")}`,
+  eye: () => `<path d="M24 100C70 38 230 38 276 100 230 162 70 162 24 100Z" fill="${C.cream}" stroke="${C.paper}" stroke-width="3"/><circle cx="150" cy="100" r="40" fill="${C.wine}"/><circle cx="150" cy="100" r="20" fill="${C.dark}"/><circle cx="162" cy="88" r="8" fill="#fff"/>
+    <path d="M40 74 28 54M76 56 68 36M150 44V22M224 56l8-20M260 74l12-20" stroke="${C.cream}" stroke-width="3" stroke-linecap="round"/>`,
+  door: () => `<rect x="70" y="14" width="160" height="176" fill="#1a1411" stroke="${C.paper}" stroke-width="3"/><path d="M96 190V30l60 12v140Z" fill="#2c211b" stroke="${C.paper}" stroke-width="2"/>
+    <path d="M156 42v140l60-20V54Z" fill="${C.gold}" opacity=".28"/><path d="M156 42v140" stroke="${C.gold}" stroke-width="5"/><circle cx="142" cy="112" r="4.5" fill="${C.cream}"/>${ant(200, 175, .7, 70, C.cream)}`,
+  whisper: () => `<g stroke="${C.cream}" stroke-width="2.5" fill="${C.paper}"><path d="M40 40h130a14 14 0 0 1 14 14v34a14 14 0 0 1-14 14H90l-24 20v-20H40a14 14 0 0 1-14-14V54a14 14 0 0 1 14-14Z"/><path d="M130 118h130a14 14 0 0 1 14 14v26a14 14 0 0 1-14 14h-16v16l-22-16h-92a14 14 0 0 1-14-14v-26a14 14 0 0 1 14-14Z" fill="${C.rose}" transform="translate(-6 8)"/></g>
+    <g fill="${C.dark}">${[56, 72, 88].map(x => `<circle cx="${x}" cy="71" r="5"/>`).join("")}${[164, 180, 196].map(x => `<circle cx="${x}" cy="153" r="5"/>`).join("")}</g>`,
+  house: () => `<path d="M44 176V92l106-52 106 52v84Z" fill="#241a14" stroke="${C.paper}" stroke-width="3"/><path d="M44 92l106-52 106 52" fill="#120d0a" stroke="${C.paper}" stroke-width="3"/>
+    ${[[70, 104], [124, 104], [178, 104], [70, 140], [178, 140]].map(([x, y], k) => `<rect x="${x}" y="${y}" width="34" height="26" fill="${k % 2 ? "#15100d" : C.gold}" stroke="${C.cream}" stroke-width="1.5"/>`).join("")}<rect x="130" y="132" width="40" height="44" fill="#0b0807" stroke="${C.cream}" stroke-width="1.5"/>
+    <path d="M10 180h280" stroke="${C.paper}" stroke-width="2"/>${ant(36, 189, .5, 90, C.cream)}${ant(262, 189, .5, 80, C.cream)}`,
+  paths: () => `<path d="M30 180C60 120 100 110 140 100S230 70 270 20" stroke="${C.rose}" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 12"/><path d="M30 180C80 160 150 150 200 120S250 80 270 70" stroke="${C.gold}" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 12"/>
+    <path d="M30 180c70-10 140-10 240-40" stroke="${C.cream}" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="30" cy="180" r="8" fill="${C.cream}"/><circle cx="270" cy="140" r="8" fill="${C.cream}"/>`,
+  girlshouse: () => `<g transform="translate(150 0) scale(.62)" opacity=".95">${ART.house()}</g>${faceless(60, 150, 1.05)}${faceless(110, 156, .95, C.cream)}`,
+  trail: () => { const r = rnd(1, 7); const pts = Array.from({ length: 9 }, (_, i) => [24 + i * 31, 160 - Math.sin(i * .8) * 50 - i * 6]); return `<path d="${pts.map((p, i) => (i ? "L" : "M") + p[0] + " " + p[1]).join(" ")}" stroke="${C.paper}" stroke-width="2" fill="none" stroke-dasharray="3 7" opacity=".6"/>${pts.map((p, i) => ant(p[0], p[1], .55 + (i % 3) * .08, 70 + i * 8 - 90, i % 2 ? C.cream : C.paper)).join("")}`; },
+  question: () => `<text x="150" y="156" text-anchor="middle" font-family="Georgia,serif" font-size="170" font-weight="700" fill="${C.wine}">?</text>${ant(210, 150, 1, 30, C.cream)}${ant(86, 70, .7, -30, C.paper)}`
+};
+
 function showStory() {
   clearTimeout(sTimer);
   const s = sList[sIdx], body = $("#storyBody");
   [...$("#bars").children].forEach((b, k) => { b.classList.toggle("done", k < sIdx); const f = $("i", b); f.style.transition = "none"; f.style.width = k < sIdx ? "100%" : "0"; });
-  const interactive = s.type === "poll" || s.type === "ask";
-  const dur = interactive ? 0 : (s.type === "read" ? 9000 : 6000);
+  const interactive = s.type === "poll" || s.type === "ask" || s.type === "cta";
+  const textLen = (s.t || "").replace(/<[^>]+>/g, "").length;
+  const dur = interactive ? 0 : s.type === "read" ? 10000 : Math.min(13000, 5500 + textLen * 45);
   body.innerHTML = "";
+  const art = el("div", "s-art", `<svg viewBox="0 0 300 200">${(ART[s.art] || ART.question)()}</svg>`);
+  const card = el("div", "s-card" + (interactive || s.type === "read" ? " dark" : ""));
+  if (s.k) card.append(el("small", "kick", s.k));
+  card.append(el("h3", "", s.h));
   if (s.type === "poll") {
-    body.append(el("h3", "", s.h), el("p", "", s.q));
     s.opts.forEach((o, k) => {
       const b = el("button", "poll-bar", `<i style="width:0"></i><span><b>${o}</b><b class="pc"></b></span>`);
-      b.onclick = () => { body.querySelectorAll(".poll-bar").forEach((x, j) => { const v = s.fake[j] + (j === k ? 1 : 0); $("i", x).style.width = v + "%"; $(".pc", x).textContent = v + "%"; x.disabled = true; }); sTimer = setTimeout(nextStory, 2500); };
-      body.append(b);
+      b.onclick = () => { card.querySelectorAll(".poll-bar").forEach((x, j) => { const v = s.fake[j] + (j === k ? 1 : 0); $("i", x).style.width = v + "%"; $(".pc", x).textContent = v + "%"; x.disabled = true; }); sTimer = setTimeout(nextStory, 3000); };
+      card.append(b);
     });
   } else if (s.type === "ask") {
     const inp = el("input"); inp.placeholder = "Escreva sua resposta…";
-    const b = el("button", "btn", "Enviar");
-    b.onclick = () => { body.innerHTML = `<h3>Enviado! 🐜</h3><p>Resposta ficcional do perfil:<br><i>“Talvez as formigas sejam aquilo que não vemos, mas que trabalha sem parar.”</i></p>`; sTimer = setTimeout(nextStory, 3500); };
-    body.append(el("h3", "", s.h), el("p", "", s.q), inp, b);
+    const b = el("button", "send", "Enviar");
+    b.onclick = () => { card.innerHTML = `<small class="kick">RESPOSTA</small><h3>Enviado! 🐜</h3><p>Resposta ficcional do perfil:<br><i>“Talvez as formigas sejam aquilo que não vemos, mas que trabalha sem parar.”</i></p>`; sTimer = setTimeout(nextStory, 4500); };
+    card.append(inp, b);
   } else if (s.type === "read") {
-    body.append(el("h3", "", s.h));
-    const p = el("p"); body.append(p, el("small", "", s.note));
-    let n = 0; (function tick() { if (!storyOv.classList.contains("hidden") && sList[sIdx] === s && n < s.lines.length) { p.innerHTML += (n ? "<br><br>" : "") + s.lines[n++]; setTimeout(tick, 2600); } })();
+    const p = el("p", "readp"); card.append(p, el("small", "note", s.note));
+    let n = 0; (function tick() { if (!storyOv.classList.contains("hidden") && sList[sIdx] === s && n < s.lines.length) { p.innerHTML += (n ? "<br><br>" : "") + s.lines[n++]; setTimeout(tick, 2800); } })();
+  } else if (s.type === "cta") {
+    card.append(el("p", "", s.t));
+    const a = el("a", "cta", s.label); a.href = s.link; card.append(a);
   } else {
-    body.append(el("h3", "", s.h), el("p", "", s.t));
+    card.append(el("p", "", s.t));
   }
+  body.append(art, card);
   if (dur) {
     requestAnimationFrame(() => { const f = $("i", $("#bars").children[sIdx]); f.style.transition = `width ${dur}ms linear`; f.style.width = "100%"; });
     sTimer = setTimeout(nextStory, dur);
@@ -348,9 +428,16 @@ function prevStory() {
   else showStory();
 }
 let hlIdx = 0;
+const SBG = {
+  Vida: "radial-gradient(circle at 50% 18%,#4a2a1c,#120b08 70%)",
+  Obras: "radial-gradient(circle at 50% 18%,#244a38,#08110c 70%)",
+  Estilo: "radial-gradient(circle at 50% 18%,#4a2030,#10070a 70%)",
+  "O conto": "radial-gradient(circle at 50% 18%,#26364f,#07090d 70%)",
+  Quiz: "radial-gradient(circle at 50% 18%,#5a1220,#0c0507 70%)"
+};
 function openHighlight(i) {
   const x = HIGHLIGHTS[i]; hlIdx = i;
-  openStories(x.name, x.stories === "quiz" ? STORIES_QUIZ : x.stories.map(s => ({ type: "text", ...s })), HL_STYLE[x.name].bg);
+  openStories(x.name, x.stories === "quiz" ? STORIES_QUIZ : x.stories.map(s => ({ type: "text", ...s })), SBG[x.name]);
 }
 $("#tapNext").onclick = nextStory; $("#tapPrev").onclick = prevStory; $("#closeStory").onclick = closeStory;
 storyOv.addEventListener("click", e => { if (e.target === storyOv) closeStory(); });
@@ -359,6 +446,7 @@ const HL_STYLE = {
   Vida:   { bg: "linear-gradient(145deg,#e9cfa5,#b58a5a)", art: `<g fill="#2a1a12"><circle cx="32" cy="25" r="9" fill="#e9cfa5" stroke="#2a1a12" stroke-width="2.4"/><path d="M22 24c-2-9 5-14 11-13 7 1 10 8 8 15-1-6-5-9-9-9s-8 3-10 7Z"/><path d="M12 56c0-12 8-18 20-18s20 6 20 18Z"/></g>` },
   Obras:  { bg: "linear-gradient(145deg,#2f4a38,#16221a)", art: `<g stroke="#f1e4cf" stroke-width="2.2" stroke-linejoin="round"><rect x="12" y="38" width="40" height="9" rx="2" fill="#8c1d2b"/><rect x="16" y="28" width="34" height="9" rx="2" fill="#d9b88f"/><rect x="11" y="18" width="38" height="9" rx="2" fill="#e07a7a" transform="rotate(-4 30 22)"/><path d="M18 42.5h28M22 32.5h22" stroke="#2a1a12" stroke-width="1.6" fill="none"/></g>` },
   Estilo: { bg: "linear-gradient(145deg,#4a2a22,#150e0b)", art: `<g stroke-linecap="round" stroke-linejoin="round"><path d="M50 10C36 10 24 22 22 40c10-2 24-10 28-30Z" fill="#d9b88f" stroke="#f1e4cf" stroke-width="2"/><path d="M48 12 20 46" stroke="#8c1d2b" stroke-width="2.4" fill="none"/><path d="M20 46l-3 6" stroke="#f1e4cf" stroke-width="2.4" fill="none"/><path d="M16 56h28" stroke="#f1e4cf" stroke-width="2.4" fill="none"/></g>` },
+  "O conto": { bg: "linear-gradient(145deg,#26364f,#0d131c)", art: `<g stroke-linejoin="round"><path d="M10 56V30l22-12 22 12v26Z" fill="#e9cfa5" stroke="#2a1a12" stroke-width="2.2"/><rect x="26" y="38" width="12" height="18" fill="#2a1a12"/></g><g fill="#2a1a12" stroke="#2a1a12" stroke-width="2" stroke-linecap="round" transform="translate(50 52) scale(.35)"><ellipse cx="0" cy="-16" rx="5" ry="6"/><ellipse cx="0" cy="-4" rx="4" ry="6"/><ellipse cx="0" cy="12" rx="7" ry="10"/></g>` },
   Quiz:   { bg: "linear-gradient(145deg,#a3283a,#4a0d15)", art: `<g fill="#f1e4cf" stroke="#f1e4cf" stroke-width="2" stroke-linecap="round"><ellipse cx="32" cy="22" rx="4" ry="5"/><ellipse cx="32" cy="31" rx="3.4" ry="5"/><ellipse cx="32" cy="44" rx="6" ry="8"/><path fill="none" d="M30 17 25 10M34 17 39 10M29 29 18 25M35 29 46 25M29 33 17 38M35 33 47 38M30 49 22 56M34 49 42 56"/></g>` }
 };
 function renderHighlights() {
