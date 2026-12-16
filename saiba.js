@@ -212,12 +212,13 @@
   ];
 
   const CREDITS = [
+    ["Retrato da capa (post 1)", "Arquivo Nacional, Correio da Manhã · domínio público", "https://commons.wikimedia.org/wiki/File:Lygia_Fagundes_Telles,_sem_data.tif"],
     ["Formiga (post 2)", "Carlos Eduardo Joos · CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Black_garden_ant_(51503768140).jpg"],
     ["Sobrado (post 3)", "paulisson miura · CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Sobrado_do_Beco_Alto_(Cuiab%C3%A1_-_MT)_(8451470449).jpg"],
     ["Lygia em 1945 (post 7)", "Domínio público", "https://commons.wikimedia.org/wiki/File:Lygia_Fagundes_Telles_em_1945.jpg"],
     ["Capa de Porão e Sobrado (post 7)", "Gvfranca · CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Capa_de_Por%C3%A3o_e_Sobrado,_de_Lygia_Fagundes_Telles.jpg"],
     ["Com Hilda Hilst (post 7)", "Autor desconhecido · domínio público", "https://commons.wikimedia.org/wiki/File:Lygia_Fagundes_Telles_with_Hilda_Hilst.jpg"],
-    ["Lygia em 2011 (post 7)", "Ministério da Cultura · CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Lygia_F_Telles_-_Ana_de_Hollanda_-_MinC_(7)_(cropped).jpg"]
+    ["Lygia em 2011 (post 7)", "Augusto Canuto/MinC · CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Lygia_F_Telles_-_Ana_de_Hollanda_-_MinC_(7)_(cropped).jpg"]
   ];
 
   let fi = 0, qi = 0, ci = 0;

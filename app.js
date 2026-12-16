@@ -15,10 +15,10 @@ const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls)
 const EDICAO = "TELLES, Lygia Fagundes. “As formigas”. In: Seminário dos Ratos, 1977. Trecho conferido em cópias online; confirmar na edição impressa.";
 
 // Se o grupo descobrir o crédito real das fotos (autor, acervo ou site), troque o texto abaixo.
-const FOTOS_FONTE = "reunidas pelo GP 08 em pesquisa na internet; autoria não identificada.";
+const FOTOS_FONTE = "a capa é do Arquivo Nacional (fundo Correio da Manhã), domínio público, via Wikimedia Commons; as demais foram reunidas pelo GP 08 em pesquisa na internet (autoria não identificada).";
 
 const POSTS = [
-  { id: 1, theme: "photo", photo: "imagens/2.jpg", title: "Quem foi <em>Lygia?</em>", icon: "✒️", type: "carousel",
+  { id: 1, theme: "photo", photo: "imagens/commons/lygia-semdata.jpg", photoAlt: "Retrato em preto e branco de Lygia Fagundes Telles diante de uma estante de livros", title: "Quem foi <em>Lygia?</em>", icon: "✒️", type: "carousel",
     slides: [{ img: "imagens/3.jpg" }, { img: "imagens/1.jpg" }, { img: "imagens/5.jpg" }, { img: "imagens/4.jpg" }, { img: "imagens/6.jpg" }],
     caption: "Lygia Fagundes Telles nasceu em São Paulo e se tornou uma das maiores vozes da prosa brasileira. Seus contos e romances olham para a intimidade, a memória e as relações humanas — e, às vezes, deixam o fantástico entrar pela fresta. Pós-1945, mas com um projeto estético só dela. Arraste para ver as fotos. <small>Fotos " + FOTOS_FONTE + "</small>",
     art: "Quem foi Lygia?", emoji: "👩‍🦳" },
@@ -53,7 +53,7 @@ const POSTS = [
       { h: "1973", t: "Publica o romance <mark>As Meninas</mark>, premiado com o Jabuti, o Coelho Neto (ABL) e o prêmio da APCA." },
       { h: "1977", t: "Publica <mark>Seminário dos Ratos</mark>, livro de contos que inclui “As formigas”: o fantástico rachando o cotidiano." },
       { h: "Reconhecimento", t: "Ocupa a Cadeira 16 da Academia Brasileira de Letras (posse em 1987) e recebe o Prêmio Camões, o maior da língua portuguesa, em 2005." },
-      { img: "imagens/commons/lygia-minc.jpg", cap: "Lygia em 2011", credit: "Ministério da Cultura · CC BY 2.0 · Wikimedia Commons", alt: "Retrato de Lygia Fagundes Telles idosa, sorrindo, em 2011" },
+      { img: "imagens/commons/lygia-minc.jpg", cap: "Lygia em reunião do Conselho da Cinemateca, 2011", credit: "Foto: Augusto Canuto/MinC · CC BY 2.0 · Wikimedia Commons", alt: "Retrato de Lygia Fagundes Telles idosa, sorrindo, em 2011" },
       { h: "2022", t: "Morre em São Paulo, em 3 de abril, aos 103 anos — deixando uma obra que continua sendo lida e relida." }
     ] },
   { id: 8, theme: "green", title: "Quem habita o <em>sobrado?</em>", icon: "🕯️", type: "carousel",
