@@ -337,8 +337,21 @@ function showStory() {
     sTimer = setTimeout(nextStory, dur);
   }
 }
-function nextStory() { if (sIdx < sList.length - 1) { sIdx++; showStory(); } else { const h = sList; closeStory(); } }
-function prevStory() { if (sIdx > 0) sIdx--; showStory(); }
+function nextStory() {
+  if (sIdx < sList.length - 1) { sIdx++; showStory(); }
+  else if (hlIdx < HIGHLIGHTS.length - 1) openHighlight(hlIdx + 1);
+  else closeStory();
+}
+function prevStory() {
+  if (sIdx > 0) { sIdx--; showStory(); }
+  else if (hlIdx > 0) openHighlight(hlIdx - 1);
+  else showStory();
+}
+let hlIdx = 0;
+function openHighlight(i) {
+  const x = HIGHLIGHTS[i]; hlIdx = i;
+  openStories(x.name, x.stories === "quiz" ? STORIES_QUIZ : x.stories.map(s => ({ type: "text", ...s })), HL_STYLE[x.name].bg);
+}
 $("#tapNext").onclick = nextStory; $("#tapPrev").onclick = prevStory; $("#closeStory").onclick = closeStory;
 storyOv.addEventListener("click", e => { if (e.target === storyOv) closeStory(); });
 
@@ -350,10 +363,10 @@ const HL_STYLE = {
 };
 function renderHighlights() {
   const h = $("#highlights");
-  HIGHLIGHTS.forEach(x => {
+  HIGHLIGHTS.forEach((x, i) => {
     const st = HL_STYLE[x.name];
     const b = el("button", "hl", `<div class="ring"><div class="hl-cv" style="background:${st.bg}"><svg viewBox="0 0 64 64">${st.art}</svg><img src="img/destaque-${x.name.toLowerCase()}.jpg" alt="" onerror="this.remove()"></div></div><span>${x.name}</span>`);
-    b.onclick = () => openStories(x.name, x.stories === "quiz" ? STORIES_QUIZ : x.stories.map(s => ({ type: "text", ...s })), st.bg);
+    b.onclick = () => openHighlight(i);
     h.appendChild(b);
   });
 }
